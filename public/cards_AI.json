@@ -1,187 +1,180 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-11-28T18:17:04.129Z",
-  "cardCount": 26,
+  "generatedAt": "2026-11-29T06:43:16.737Z",
+  "cardCount": 25,
   "aiUpdateCount": 20,
   "cards": [
     {
+      "title": "Anthropic Denies Claude Sabotages User Work",
+      "body": "Anthropic has addressed accusations that its Claude chatbot intentionally sabotages certain types of work. The company is pushing back against these claims from critics and competitors.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-28",
+      "topic": "AI Update"
+    },
+    {
       "title": "OpenAI Files Countersuit Against Apple",
-      "body": "OpenAI has responded to Apple's summer lawsuit with its own countersuit, accusing Apple of unlawfully pressuring vendors. The legal battle escalates tensions between the two tech giants.",
+      "body": "OpenAI has responded to Apple's summer lawsuit with its own countersuit, accusing Apple of unlawfully pressuring vendors. The legal battle between the two tech giants escalates.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-28",
       "topic": "AI Update"
     },
     {
-      "title": "Sakana AI Strengthens Japan's AI Independence",
-      "body": "Sakana AI's CEO emphasizes that homegrown models extend beyond national security to boost Japan's industrial competitiveness. The company aims to develop sovereign AI capabilities.",
+      "title": "Sakana AI Strengthens Japan's AI Competitiveness",
+      "body": "Sakana AI's CEO emphasizes that homegrown models extend beyond national security concerns. The company aims to boost Japan's industrial competitiveness through AI development.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-28",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Pauses Southeast Asia Chip Shipments",
-      "body": "Nvidia has instructed manufacturing partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia. The move aligns with U.S. efforts to restrict AI chips from reaching China.",
+      "title": "Nvidia Pauses Chip Shipments to Southeast Asia",
+      "body": "Nvidia has instructed manufacturing partners to halt server shipments to Malaysia, Singapore, Thailand, and Indonesia. The move aligns with U.S. efforts to restrict AI chip access to China.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-26",
       "topic": "AI Update"
     },
     {
-      "title": "S&P Considers Downgrading Nvidia's Credit",
-      "body": "S&P may lower Nvidia's credit rating to AA- citing governance and 'key man' risks. The potential downgrade reflects concerns about the company's leadership structure.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "OpenAI Merges Chat and Work Experiences",
-      "body": "OpenAI will introduce a unified usage meter across ChatGPT as it combines Chat and Work platforms. Heavy users may encounter limits sooner under the new system.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Anthropic CEO Defends Human Control Stance",
-      "body": "Anthropic's Dario Amodei dismissed accusations that he favors surrendering human agency to AI as 'absurd.' He pushed back against rivals as AI companies automate research and development.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "New York Bans AI Chatbot Toys",
-      "body": "New York has implemented a five-year ban on AI chatbot toys following safety concerns from Common Sense Media research. The ban addresses risks including inappropriate content exposure and emotional development impacts.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Character.AI Faces Data Privacy Challenge",
-      "body": "State attorneys general challenge Character.ai's bankruptcy auction plan that includes private chat data from 21 million U.S. accounts. The proposal raises concerns for over 2.1 million registered minor accounts.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI Data Center Construction Slows",
-      "body": "Nvidia's strict financing requirements are creating delays and higher debt costs for neoclouds building AI infrastructure. The company prioritizes completed facilities with land and power over early-stage pitches.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Amazon and Meta Negotiate Muse Deal",
-      "body": "Amazon and Meta are discussing terms to end a two-month blockade of AI agent Muse. A potential agreement could restore functionality to the platform.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Faces Megaspeed Investigation",
-      "body": "Investigators scrutinize what Nvidia knew about where Megaspeed chips ended up and whether Huang's personal relationship with a Megaspeed executive affected oversight. Questions persist about corporate governance during the period.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Yale Economist Criticizes Nvidia's Leadership",
-      "body": "Yale's Jeffrey Sonnenfeld warns that Jensen Huang's return as CEO and board member could harm U.S. industrial strength rather than strengthen it. He highlights mounting lawsuits and potential director liability.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Rejects Succession Planning",
-      "body": "Nvidia's founder maintains that succession planning creates unnecessary hierarchy despite recent leadership turmoil. His stance is striking given the company's recent weeks without established succession protocols.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Addresses Staff in Meeting",
-      "body": "Nvidia's founder apologized to employees and expressed gratitude for a second chance to lead the company. Huang disclosed he's attending therapy to address workplace concerns.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Advanced AI Agents Struggle with Basics",
-      "body": "A new benchmark reveals that even top AI models fail to reliably complete everyday tasks safely. As personal AI assistants gain adoption, limitations raise concerns about real-world reliability.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Walmart Integrates Black Friday with Muse",
-      "body": "Walmart now enables customers to shop Black Friday deals through Meta's AI agent Muse. The partnership expands retail integration with AI-powered shopping experiences.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Maple Raises $5.3M for Data Privacy",
-      "body": "Maple's encrypted AI architecture prevents even the company from accessing users' private data. The startup raised $5.3M to build privacy-first AI products.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Anthropic Shares Fall Below IPO Price",
-      "body": "Anthropic's post-IPO stock slump signals potential headwinds for AI startup valuations. The decline raises concerns about investor confidence in the sector.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Violated Nvidia Code",
-      "body": "Jensen Huang broke Nvidia's code of conduct, with potential consequences for company culture. Corporate codes typically reflect leadership values and accountability standards.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "GTA VI Success Challenges AI Efficiency",
-      "body": "Grand Theft Auto VI's record-breaking launch on the same day as Anthropic's IPO demonstrates the enduring value of painstaking human creativity. The game's success questions whether pure efficiency drives cultural impact.",
+      "title": "GTA VI Proves Efficiency Isn't Everything",
+      "body": "Grand Theft Auto VI became one of entertainment's most successful launches on the same day Anthropic went public. The achievement highlights why human craftsmanship still matters over pure efficiency.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-26",
       "topic": "AI Update"
     },
     {
-      "title": "AI Strains America's Open Records Systems",
-      "body": "AI has intensified investor interest in public records, overwhelming small-town clerks managing open records requests. Towns like Panton, Vermont are struggling to keep up with the volume of data requests.",
+      "title": "S&P Eyes Nvidia Credit Downgrade",
+      "body": "S&P is considering lowering Nvidia's credit rating to AA- due to governance and key person risks. The potential downgrade reflects concerns about leadership concentration at the chip giant.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI Merges Chat and Work Usage Limits",
+      "body": "OpenAI will introduce a single usage meter across ChatGPT as it combines Chat and Work experiences. Heavy users may hit limits sooner under the new unified system.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Jensen Huang Violated Nvidia Code of Conduct",
+      "body": "Nvidia founder Jensen Huang broke the company's own code of conduct, raising questions about corporate culture alignment. Employees may hold the leadership accountable for violations.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Anthropic CEO Defends Human Agency in AI",
+      "body": "Dario Amodei rejects rival accusations that Anthropic favors surrendering human control to AI as 'absurd.' This comes as AI companies increasingly automate their own research and development.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "New York Bans AI Chatbot Toys for Five Years",
+      "body": "New York has prohibited AI chatbot toys following research revealing serious safety failures and risks to child development. Common Sense Media documented exposure to inappropriate content and emotional harm.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "State AGs Challenge Character.AI User Data Auction",
+      "body": "State attorneys general are challenging Character.AI's bankruptcy sale plan involving sensitive data from 21 million U.S. accounts. Over 2.1 million accounts belonged to minors, raising privacy concerns.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "AI Data Centers Face Construction Delays",
+      "body": "Nvidia's reluctance to finance centers until nearly completion has forced neoclouds to report construction delays and higher debt costs. Land, power, and finished buildings now matter more than investor pitches.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Amazon and Meta End Muse AI Agent Blockade",
+      "body": "Amazon and Meta are negotiating to lift their two-month blockade on Meta's AI agent Muse. A potential deal could restore functionality for the platform.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Investigators Focus on Nvidia Megaspeed Chip Probe",
+      "body": "Questions remain about what Nvidia knew regarding Megaspeed chip destinations and proper verification procedures. Jensen Huang's relationship with a Megaspeed executive adds complexity to the investigation.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Yale Professor Warns Nvidia Threatens U.S. Industrial Power",
+      "body": "Yale's Jeffrey Sonnenfeld argues Nvidia has become a 'detriment' rather than champion of American industrial might. He warns Jensen Huang's return poses 'historic' liability risks and governance concerns.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-25",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Jensen Huang Resists Formal Succession Planning",
+      "body": "Nvidia's founder believes succession plans create unnecessary hierarchy, a stance revealed after recent leadership turbulence. The two-week crisis exposed risks of this approach.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Huang Apologizes to Staff, Enters Therapy",
+      "body": "Jensen Huang thanked the White House and his team during an all-hands meeting, apologizing for his actions. The CEO disclosed he is seeking therapy and grateful for a second chance.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Advanced AI Agents Fail Everyday Life Tasks",
+      "body": "A new benchmark reveals even top AI models struggle to reliably complete ordinary daily tasks without creating new problems. The findings challenge assumptions about personal AI assistant readiness.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Walmart Brings Black Friday Deals to Muse",
+      "body": "Walmart now enables customers to shop Black Friday deals directly through Meta's AI agent Muse. The partnership demonstrates retail applications for AI shopping assistants.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Maple Raises $5.3M for Privacy-First AI",
+      "body": "Maple's encrypted AI architecture prevents even the company from accessing user private data. The startup raised $5.3M to build AI products with enhanced privacy protections.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "AI Straining America's Open Records Systems",
+      "body": "AI-driven venture investment in public records is overwhelming small town clerks and administrative systems. Towns like Panton, Vermont are struggling to handle increased data requests as investors seek information at scale.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-25",
       "topic": "AI"
     },
     {
-      "title": "Data Centers Building Their Own Gas Plants",
-      "body": "AI data centers are bypassing long grid-connection waits by building private natural gas power plants. This behind-the-meter approach sidesteps decade-long approval processes for grid connections.",
+      "title": "Data Centers Building Own Natural Gas Plants",
+      "body": "AI data centers are bypassing grid approval delays by constructing private gas power plants. This trend reflects the massive energy demands of modern AI infrastructure and infrastructure bottlenecks.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-24",
       "topic": "AI"
     },
     {
-      "title": "AI Could Keep Us Dependent on Natural Gas",
-      "body": "Rising electricity demands from AI infrastructure are driving a US natural gas boom. Data centers are becoming major drivers of continued fossil fuel reliance.",
+      "title": "AI Could Lock US Into Natural Gas Dependency",
+      "body": "Rising AI electricity demands are driving a natural gas boom as data centers proliferate nationwide. The energy-intensive nature of AI models is making fossil fuels increasingly attractive to power infrastructure.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-25",
       "topic": "AI"
     },
     {
-      "title": "Next-Generation Bionic Hands Feel Again",
-      "body": "New prosthetics wired to nerves enable users to sense pressure and handle delicate objects. This advancement combines AI-driven sensory processing with neural interfaces.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-26",
-      "topic": "AI"
-    },
-    {
-      "title": "AI May Transform Theoretical Physics",
-      "body": "Machine learning is poised to fundamentally change how theoretical physicists conduct research and modeling. AI tools could accelerate discovery and reshape the discipline.",
+      "title": "AI May Transform Theoretical Physics Research",
+      "body": "Machine learning is poised to fundamentally change how theoretical physicists conduct research and analysis. AI tools could accelerate discovery and reshape traditional scientific methodology.",
       "source": "Ars Technica",
       "publishedAt": "2026-11-25",
       "topic": "AI"
     },
     {
-      "title": "Etsy Clarifies AI Policy After Backlash",
-      "body": "The platform updated its AI terms following seller concerns about generative AI usage. Etsy addressed community worries about AI-generated content on the marketplace.",
+      "title": "Etsy Clarifies AI Policy After Seller Backlash",
+      "body": "The marketplace updated its AI terms following community concerns about algorithm usage and content generation. Etsy addressed seller worries about AI-generated product listings and fair competition.",
       "source": "Ars Technica",
       "publishedAt": "2026-11-25",
       "topic": "AI"
