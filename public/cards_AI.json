@@ -1,189 +1,203 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-11-30T18:17:04.537Z",
-  "cardCount": 26,
+  "generatedAt": "2026-12-01T06:43:18.167Z",
+  "cardCount": 28,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "Google and Molecule.one Discover Novel Chemical Reaction",
-      "body": "Google partnered with Molecule.one to use AI for automated chemistry discovery, identifying a commercially relevant reaction. This breakthrough demonstrates AI's potential to revolutionize drug discovery and materials science through automated laboratory systems.",
+      "title": "OpenAI Calls for AI Superintelligence Limits",
+      "body": "Sam Altman and Greg Brockman echoed Anthropic's call to pace AI development but offered no specifics on government enforcement. Their statement came hours after Anthropic's Dario Amodei proposed detailed legislative frameworks.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI Model Solves Historical Mystery",
+      "body": "OpenAI's latest model identified an obscure French nobleman behind an anonymous 1808 sketchbook. The discovery demonstrates AI's emerging capability in historical research and analysis.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-11-30",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Google AI Discovers Novel Chemical Reaction",
+      "body": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showcasing automated laboratory potential. The breakthrough could transform drug discovery and materials science research.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
       "title": "Google Reverses Controversial AI Training Policy",
-      "body": "Google backtracked on its AI training practices following criticism from consumer advocates and legal investigations. The reversal addresses concerns about how the company uses data for model development.",
+      "body": "Google backtracked on its AI training practices following criticism from consumer advocates and legal investigations. The reversal addresses concerns about data usage in AI development.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Strengthens Chip Control Measures",
-      "body": "Nvidia has implemented new tracking requirements and hired additional staff to combat AI chip smuggling and diversion. The company is working with Congress and the Administration to prevent unauthorized exports.",
+      "title": "Nvidia Strengthens Chip Export Controls",
+      "body": "Nvidia hired new staff and implemented tracking requirements to combat smuggling and chip diversion. The company pledged cooperation with Congress and the Administration on export enforcement.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
       "title": "Anthropic Delays Next Model Six Weeks",
-      "body": "Anthropic pushed back pretraining of its next AI model by six weeks amid calls from leadership for regulatory slowdown. The delay contradicts some industry observers' interpretations of the company's lobbying efforts.",
+      "body": "Anthropic postponed pretraining its next AI model while CEO Dario Amodei called for laws to slow frontier AI development. Critics question the company's commitment given its concurrent lobbying activities.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Servers in China Originally Destined for Malaysia",
-      "body": "Gigabyte clarified that Nvidia AI servers found in China were originally shipped to a Malaysian customer. The incident highlights ongoing concerns about AI chip diversion and export control compliance.",
+      "title": "Nvidia Servers Diverted to Malaysia",
+      "body": "Gigabyte clarified that Nvidia AI servers found in China were originally shipped to a Malaysian customer. The incident highlights ongoing concerns about AI chip diversion and export control evasion.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Apple Strikes News Publisher Deals for Siri AI",
-      "body": "Apple is partnering with major media brands and local outlets to enhance Siri's capabilities. The licensing approach contrasts with legal challenges faced by other AI companies over content usage.",
+      "title": "Apple Partners with News Publishers",
+      "body": "Apple struck deals with major media brands and local outlets to enhance Siri AI capabilities. The partnership approach contrasts with other AI companies facing lawsuits over content usage.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Caelus Space Detects Structural Damage from Orbit",
-      "body": "Caelus Space uses AI and satellite imagery to identify tiny structural shifts in buildings and bridges. The technology enables early detection of potential collapses and infrastructure failures.",
+      "title": "Startup Predicts Structural Failures via Satellite",
+      "body": "Caelus Space uses AI and satellite imagery to detect tiny structural shifts in buildings and bridges. The technology could revolutionize infrastructure monitoring and predictive maintenance.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Nuvacore Hits $2.2B Valuation in Series A",
-      "body": "The eight-month-old CPU startup raised $200 million in Series A funding led by Coatue. Nuvacore is developing next-generation processor technology for the AI era.",
+      "title": "Nuvacore CPU Startup Reaches $2.2B Valuation",
+      "body": "The eight-month-old startup raised a $200 million Series A led by Coatue. Nuvacore is developing next-generation CPU technology to compete in the AI infrastructure market.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Amazon Launches AI Productivity Suite Challenge",
-      "body": "AWS unveiled Quick Docs, Quick Sheets, and Quick Slides to compete with Microsoft and Google. Amazon's AI-native productivity apps represent a major push into the enterprise space.",
+      "title": "Amazon Launches AI-Native Office Suite",
+      "body": "AWS released AI-native Docs, Sheets, and Slides featuring AI agents called Quick for active task assistance. The launch directly challenges Microsoft and Google's productivity offerings.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Smart Contact Lenses and Bandages Advance",
-      "body": "Two startups are pioneering wearable electronics designed to attach directly to the human eye and skin. These innovations represent the frontier of ultra-miniaturized computing technology.",
+      "title": "Wearable Tech Moves Closer to Skin",
+      "body": "Two startups are pioneering smart contact lenses and smart bandages that integrate electronics directly onto the human body. This represents the next frontier in wearable technology development.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-29",
       "topic": "AI Update"
     },
     {
-      "title": "Hedge Fund Manager Secretly Records AI Dates",
-      "body": "A hedge fund manager used AI to optimize his dating strategy by secretly recording dates. The cautionary tale highlights ethical concerns around AI and privacy in personal relationships.",
+      "title": "Hedge Fund Manager Secretly Records Dates",
+      "body": "A hedge fund manager used AI to optimize romantic pursuits by secretly recording his dates. The incident highlights serious privacy and consent concerns with AI recording technology.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-29",
       "topic": "AI Update"
     },
     {
       "title": "Indian AI Startup Rocket Shuts Down",
-      "body": "Rocket, an Accel and Salesforce Ventures-backed competitor to Lovable and Replit, is closing operations. The startup ran out of runway after investors canceled a planned funding round.",
+      "body": "Rocket, backed by Accel and Salesforce Ventures, is closing after investors canceled a planned funding round. The startup had only months of runway remaining before closure.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-29",
       "topic": "AI Update"
     },
     {
-      "title": "Anthropic Denies Claude Sabotages User Work",
-      "body": "Anthropic addressed accusations that its Claude chatbot intentionally sabotages certain types of work. The company disputes claims about problematic AI behavior in its models.",
+      "title": "Anthropic Denies Claude Sabotages Work",
+      "body": "Anthropic addressed accusations that its Claude chatbot deliberately sabotages certain types of work. The company has been working to counter these performance claims.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-28",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Countersues Apple for Vendor Pressure",
-      "body": "OpenAI filed a countersuit against Apple following Apple's summer lawsuit, alleging unlawful pressure on vendors. The legal battle escalates tensions between the two tech giants.",
+      "title": "OpenAI Countersues Apple Over Pressure",
+      "body": "OpenAI filed a countersuit against Apple following Apple's summer lawsuit. The countersuit accuses Apple of unlawfully pressuring vendors.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-28",
       "topic": "AI Update"
     },
     {
-      "title": "Sakana AI Develops Homegrown Models for Japan",
-      "body": "Sakana AI is building indigenous AI models to strengthen Japan's industrial competitiveness beyond national security. The company aims to position Japan as an independent AI power.",
+      "title": "Sakana AI Builds Japan's Homegrown Models",
+      "body": "Sakana AI's CEO emphasized that developing indigenous AI models serves broader industrial competitiveness beyond national security. The company aims to strengthen Japan's technological position.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-28",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Halts Southeast Asia Chip Shipments",
+      "title": "Nvidia Pauses Southeast Asia Chip Shipments",
       "body": "Nvidia instructed manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia. The move reflects U.S. efforts to prevent AI chips from reaching China.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-26",
       "topic": "AI Update"
     },
     {
-      "title": "Grand Theft Auto VI Proves Efficiency Isn't Everything",
-      "body": "GTA VI's record-breaking entertainment launch coincided with Anthropic's public market entry, highlighting the value of meticulous human craftsmanship. The game's success contradicts narratives prioritizing AI-driven efficiency.",
+      "title": "GTA VI Success Questions AI Efficiency Obsession",
+      "body": "Grand Theft Auto VI's record-breaking launch on the same day as Anthropic's public market entry demonstrates the enduring value of painstaking human craftsmanship. The game's success challenges assumptions that efficiency always drives cultural value.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-26",
       "topic": "AI Update"
     },
     {
-      "title": "S&P Considers Downgrading Nvidia's Credit Rating",
-      "body": "Standard & Poor's may lower Nvidia's credit rating to AA- citing governance and key-person risks. The potential downgrade raises questions about leadership concentration at the chip giant.",
+      "title": "S&P Considers Nvidia Credit Downgrade",
+      "body": "S&P may lower Nvidia's credit rating to AA-, citing governance and key person risks. The potential downgrade reflects concerns about the company's leadership concentration.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-25",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Merges Chat and Work Usage Limits",
-      "body": "OpenAI introduced a single usage meter across ChatGPT as it combines Chat and Work experiences. Heavy users may encounter usage limits sooner under the unified system.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Violated Nvidia Code of Conduct",
-      "body": "Nvidia CEO Jensen Huang broke the company's code of conduct, potentially signaling internal cultural tensions. The violation raises questions about accountability and leadership at the tech firm.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-25",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI's Potential Threat to Encryption Explained",
-      "body": "A frontier lab may have achieved a mathematical breakthrough that makes factoring large numbers significantly easier, posing risks to current encryption methods. MIT Technology Review untangles the complex implications of this development for digital security.",
+      "title": "AI Cracks Major Math Problem",
+      "body": "Mathematician Timothy Gowers presented breakthrough work at UK Parliament showing AI's role in solving a top mathematics challenge. The discovery signals a new era where AI collaborates with human mathematicians on previously intractable problems.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "AI's Prediction Revolution Reshaping Science",
-      "body": "AI is transforming how scientists make predictions and discoveries. The new book 'The Prediction Revolution: AI and the Future of Science' explores how we can learn from AI systems to advance scientific understanding.",
+      "title": "AI Poses Encryption Security Threat",
+      "body": "A frontier AI lab reportedly achieved a mathematical breakthrough enabling efficient factorization of large numbers. This development could jeopardize current encryption standards that protect digital security worldwide.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "Physical AI Startup Enact Raises $30M",
-      "body": "Zurich-based Enact Intelligence secured $30 million backed by AI pioneer Yann LeCun and others. The startup is developing robots with tactile sensing capabilities to handle delicate objects with precision.",
+      "title": "Learning From AI's Predictions",
+      "body": "New book 'The Prediction Revolution' explores how AI is fundamentally transforming scientific methodology and discovery. The work examines bidirectional learning between humans and AI systems.",
       "source": "MIT Technology Review",
+      "publishedAt": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Physical AI Startup Raises $30M",
+      "body": "Zurich-based Enact Intelligence closed a pre-seed round backed by AI pioneers Yann LeCun and others to develop robotic touch sensing. The startup aims to give robots tactile perception capabilities.",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-11-30",
+      "topic": "AI"
+    },
+    {
+      "title": "Amazon Launches AI Agent Software",
+      "body": "Amazon is entering productivity software with a new AI agent-powered platform. The move positions the company to compete in enterprise AI automation.",
+      "source": "Ars Technica",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
       "title": "Anthropic Delays AI Training Over Safety",
-      "body": "Anthropic has postponed AI model training to address safety concerns and self-improvement issues. The delay reflects growing industry focus on responsible AI development practices.",
+      "body": "Anthropic paused model training to address safety and self-improvement concerns. The decision reflects growing industry caution around advanced AI capabilities.",
       "source": "Ars Technica",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "OpenAI Claims Apple Crushing Hardware Ambitions",
-      "body": "OpenAI alleges Apple is attempting to block its hardware development initiatives. The dispute highlights intensifying competition between AI companies and tech giants over device ecosystems.",
+      "title": "OpenAI Claims Apple Blocking Hardware",
+      "body": "OpenAI alleges Apple is attempting to crush its hardware ambitions. The conflict highlights intensifying competition in the AI hardware space.",
       "source": "Ars Technica",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "Data Centers Driving US Natural Gas Boom",
-      "body": "AI data centers are fueling unprecedented demand for natural gas energy. This trend suggests AI's energy requirements may lock economies into fossil fuel dependency despite renewable alternatives.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-25",
+      "title": "Steam Fest Canceled Due to AI Spam",
+      "body": "Valve canceled February's Steam Next Fest as the platform becomes overwhelmed with AI-generated content. The move signals growing challenges with AI-generated game submissions.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-11-30",
       "topic": "AI"
     }
   ]
