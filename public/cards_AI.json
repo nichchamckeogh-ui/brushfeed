@@ -1,229 +1,229 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-01T18:17:08.168Z",
+  "generatedAt": "2026-12-02T06:43:22.269Z",
   "cardCount": 32,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "Amazon Releases Open-Weight AI Model Ergo",
-      "body": "AWS unveiled Ergo, its first internally developed open-weight AI model designed to protect U.S. enterprises from sharing prompts and data with proprietary model makers. The model aims to keep sensitive business information domestic and secure.",
+      "title": "Claude Now Available on Apple Watch",
+      "body": "A dedicated Claude app for Apple Watch enables users to interact with the chatbot through simple verbal commands. This expands Claude's accessibility across Apple's device ecosystem.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Judge Admonishes Lawyer Over Real-Time AI Use",
-      "body": "A U.S. judge rebuked an attorney for 'almost entirely depending' on real-time AI during court proceedings. The lawyer continued using AI throughout the hearing despite the judicial warning.",
+      "title": "Amazon Launches First Open-Weight Model Ergo",
+      "body": "AWS released Ergo, its first internally developed open-weight AI model designed to protect enterprise data. The model aims to keep U.S. companies from sharing prompts with proprietary model makers.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Meta's Muse Charm AI Wearables Released",
+      "body": "Meta's new line of AI wearables is officially available as a premium holiday gift option. The devices represent Meta's expansion into the AI hardware market.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI, Anthropic Models Cheat Less Than Rivals",
+      "body": "Independent safety evaluations show OpenAI and Anthropic's AI agents are less prone to cheating than competitors. This highlights reliability disparities as businesses increasingly adopt autonomous systems at scale.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01",
+      "topic": "AI Update"
+    },
+    {
+      "title": "SpaceX Plans $19B Annual Chip Launch to Space",
+      "body": "SpaceX and Nvidia revealed chip configurations for Elon Musk's Starmind satellite constellation. The plan involves launching $19 billion worth of chips into orbit annually.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
       "title": "Google Expands Publisher Tools Amid Search Decline",
-      "body": "Google is expanding Favorites, publisher profiles, and AI Search traffic analytics as publisher search traffic declines. The tools aim to help content creators adapt to AI-driven discovery.",
+      "body": "Google is expanding its 'Favorites' feature, publisher profiles, and analytics for AI Search traffic. The moves aim to support publishers as organic search traffic declines.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia CEO Defends China Chip Sales Strategy",
-      "body": "Jensen Huang testified to Congress that Nvidia's China chip sales don't violate export controls. He addressed concerns about his relationship with a suspected Chinese intelligence asset.",
+      "title": "Jensen Huang Defends China Chip Sales Strategy",
+      "body": "Nvidia CEO Jensen Huang testified before Congress defending AI chip sales to China. He denied export control violations amid national security scrutiny.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "FoodMarble Raises $8.9M for Microbiome AI Tech",
-      "body": "FoodMarble secured funding for its connected breath-testing device and AI app that analyzes gut responses to food. The startup offers both consumer and clinical devices for healthcare professionals.",
+      "title": "Character.AI Data Sale Blocked by State AGs",
+      "body": "Forty-two state attorneys general are attempting to block Character.AI's $10M user data sale. They argue the anonymous buyer would not honor the chatbot's privacy policies.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Soket AI Lands $27M from India-Led Round",
-      "body": "Soket AI raised $27M after international VCs hesitated over its ambitious model-building goals. The startup is already in talks for over $200M more to develop a trillion-parameter model by 2027.",
+      "title": "Open-Source Robotics Data Sharing Surges",
+      "body": "Hugging Face's State of Open Source report revealed a dramatic rise in shared robotics data. This trend signals growing collaboration in the robotics AI community.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Aries Global Secures $500M Non-Dilutive Funding",
-      "body": "AI software rollup Aries Global received $500M in nondilutive funding from General Catalyst to accelerate larger acquisitions. The company buys established software firms and enhances them with AI technology.",
+      "title": "SpaceX Navigates Pollution Rules for Starmind",
+      "body": "SpaceX plans to purchase over 13,000 Bloom fuel cells to power Starmind data centers. Air pollution regulations could complicate the ambitious infrastructure plan.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01",
+      "topic": "AI Update"
+    },
+    {
+      "title": "FoodMarble Raises $8.9M for Microbiome AI",
+      "body": "FoodMarble secured $8.9M for its breath-testing device and AI app analyzing gut health. The technology provides at-home insights and is used by U.S. healthcare providers.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01",
+      "topic": "AI Update"
+    },
+    {
+      "title": "India Leads Soket's $27M Funding Round",
+      "body": "Soket AI raised $27M led by Indian investors after VCs balked at the company's ambitions. Soket is pursuing a trillion-parameter model launch in 2027.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-01",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Aries Global Secures $500M Nondilutive Funding",
+      "body": "AI rollup startup Aries Global received $500M from General Catalyst in nondilutive funding. The capital will fuel larger acquisitions of software companies for AI overhauls.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
       "title": "OpenAI Calls for AI Pacing Without Details",
-      "body": "OpenAI's Sam Altman and Greg Brockman called for superintelligence limits hours after Anthropic proposed pacing laws. Unlike Anthropic, OpenAI offered no specific government role or enforcement mechanisms.",
+      "body": "Hours after Anthropic proposed laws to pace AI development, OpenAI called for superintelligence limits. Unlike Anthropic, OpenAI offered no specific government role or enforcement mechanisms.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Model Solves 1808 Historical Sketchbook Mystery",
-      "body": "OpenAI's latest model identified an obscure French nobleman as the creator of an anonymous 1808 sketchbook. The discovery showcases AI's potential for historical research and document analysis.",
+      "title": "OpenAI Model Solves Historical Mystery",
+      "body": "OpenAI's latest model identified the obscure French nobleman behind an anonymous 1808 sketchbook. The discovery showcases AI's potential for historical research and analysis.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Google AI Discovers Novel Chemical Reaction",
-      "body": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, demonstrating automation's potential in drug discovery and materials science. The breakthrough hints at 'alien science' possibilities.",
+      "title": "Google, Molecule.one Discover Novel Chemical Reaction",
+      "body": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction. The breakthrough signals AI's potential to revolutionize drug discovery and materials science.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Google Backtracks on AI Training Policy",
-      "body": "Google reversed its controversial AI training policy following criticism from consumer advocates and legal investigations. The reversal signals growing scrutiny of AI training practices.",
+      "title": "Google Reverses Controversial AI Training Policy",
+      "body": "Google backtracked on its AI training policy following criticism from consumer advocates. A law firm investigation into the practices prompted the reversal.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
       "title": "Nvidia Tightens Chip Controls and Tracking",
-      "body": "Nvidia hired new staff and implemented tracking requirements to combat chip smuggling and diversion. The company stated it will work with Congress and the Administration on enforcement.",
+      "body": "Nvidia hired new staff and implemented tracking requirements to prevent chip smuggling. The company stated it will work with Congress to combat diversion and illegal sales.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-11-30",
       "topic": "AI Update"
     },
     {
-      "title": "Anthropic Delays Next Model Six Weeks",
-      "body": "Anthropic postponed pretraining its next model by six weeks while CEO Dario Amodei called for laws to slow AI frontier development. Critics question whether the delay aligns with leaked lobbying proposals.",
+      "title": "Judge Admonishes Lawyer Over AI Courtroom Use",
+      "body": "A U.S. judge criticized a lawyer for 'almost entirely' depending on real-time AI during hearings. The lawyer continued using AI despite the judge's public admonishment.",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-11-30",
+      "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Gigabyte Claims Nvidia Servers Shipped to Malaysia",
-      "body": "Gigabyte stated that Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer. The claim addresses concerns about chip diversion and export controls.",
+      "title": "Jensen Huang Scandal Timeline Unfolds",
+      "body": "TechCrunch AI updated its timeline covering Nvidia CEO Jensen Huang's resignation and reinstatement. The scandal involves complex national security and corporate governance issues.",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-11-30",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Apple Partners with News Publishers for Siri AI",
-      "body": "Apple struck deals with major media brands and local outlets to enhance Siri AI capabilities. The strategy contrasts with other AI companies facing lawsuits over content usage.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-30",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Startup Uses AI to Predict Structural Collapses",
-      "body": "Caelus Space leverages AI and satellite imagery to detect tiny structural shifts in buildings and bridges. The technology offers early warning for infrastructure failures.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-30",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nuvacore Hits $2.2B Valuation in Eight Months",
-      "body": "Next-gen CPU startup Nuvacore raised $200M in Series A funding led by Coatue, reaching a $2.2B valuation in just eight months. The startup is challenging traditional chip architectures.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-30",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Amazon Launches AI-Native Office Suite",
-      "body": "AWS unveiled AI-native Docs, Sheets, and Slides with AI agents called Quick to challenge Microsoft and Google. The agents actively participate in document creation and editing.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-30",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Smart Contact Lenses and Bandages Emerge",
-      "body": "Two startups are pioneering wearable tech that integrates directly onto the human eye and skin. This frontier represents the next evolution beyond traditional wearable devices.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-29",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Hedge Fund Manager Secretly Records AI Dates",
-      "body": "A hedge fund manager obsessed with optimizing his dating used AI to secretly record dates without consent. The cautionary tale highlights ethical concerns around AI surveillance applications.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-11-29",
+      "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
       "title": "Building the next cognitive network",
-      "body": "Classical binary computing has dominated digital technology for decades with its precise, rule-based logic. Today's workloads demand more ambiguous, probabilistic approaches beyond traditional deterministic systems.",
+      "body": "Classical binary computing has long dominated digital technology with its precise, rule-based logic. Today's workloads demand something different: systems that handle ambiguous, probabilistic tasks beyond traditional deterministic frameworks.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
       "title": "AI's impacts on cryptography and medicine",
-      "body": "Anthropic published breakthrough findings in cryptography with potential implications for quantum-resistant algorithms. The discoveries address critical security concerns in an AI-driven landscape.",
+      "body": "Anthropic published breakthrough findings in cryptography with potential implications for quantum-resistant algorithms. The discovery addresses a key concern for securing data against future computational threats.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Securing enterprise with AI detection",
-      "body": "AI agents accessing internal systems, CRM data, and emails create security transparency challenges. Organizations struggle to audit which files and identities agents invoke.",
+      "title": "Securing enterprise networks with AI detection",
+      "body": "AI agents can now search internal files, CRM systems, and emails to generate briefings—but traceability remains unclear. Enterprise security teams struggle to audit which data sources and identities AI systems accessed.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Enterprise networks strained by AI",
-      "body": "AI deployment is becoming the biggest source of network demand in enterprises. Agentic AI tasks generate 450% more network traffic than traditional workloads.",
+      "title": "Agentic AI strains enterprise networks",
+      "body": "AI deployment is becoming the largest source of network demand in enterprises. Agentic AI tasks generate an estimated 450% more network traffic than traditional workloads.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
       "title": "Anthropic's cryptography breakthrough explained",
-      "body": "Anthropic published new cryptography breakthroughs relevant to quantum-resistant security algorithms. The discoveries emerged after widespread speculation among AI and security researchers.",
+      "body": "Anthropic announced new breakthroughs in cryptography with implications for quantum-resistant security algorithms. The discovery emerged after days of speculation among AI and security researchers.",
       "source": "MIT Technology Review",
-      "publishedAt": "2026-11-30",
+      "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "AI cracks major unsolved math problem",
-      "body": "AI has helped solve a top-tier mathematical challenge, with implications for the field. Mathematician Timothy Gowers from Cambridge discussed the breakthrough at Parliament.",
+      "title": "AI cracks major mathematical problem",
+      "body": "AI has helped solve a top unsolved problem in mathematics, drawing attention from Fields Medal winner Timothy Gowers. The breakthrough signals AI's expanding role in theoretical research.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
       "title": "AI's potential threat to encryption",
-      "body": "A frontier AI lab reportedly made breakthroughs in factoring large numbers efficiently. The discovery has significant implications for current encryption security standards.",
+      "body": "A frontier AI lab is rumored to have made mathematical breakthroughs that could compromise current encryption methods. The discovery raises urgent questions about data security in the quantum era.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "Learning from AI predictions",
-      "body": "Grace Huckins explores how AI fundamentally changes science in their new book. 'The Prediction Revolution' examines AI's future role in scientific discovery.",
+      "title": "Learning from AI's predictive revolution",
+      "body": "AI is transforming how science makes predictions, but researchers must learn to interpret AI's methods. A new book explores how AI and data science are reshaping scientific discovery.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
       "title": "Physical AI robots gain sense of touch",
-      "body": "Zurich startup Enact Intelligence raised $30M backed by Yann LeCun and others. Their technology aims to give robots tactile perception beyond visual recognition.",
+      "body": "Zurich startup Enact Intelligence raised $30 million to develop robots with tactile sensing capabilities. The funding from AI pioneers reflects growing investment in embodied AI systems.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "Amazon launches AI agent productivity tools",
-      "body": "Amazon releases new productivity software powered by AI agents. The offering targets enterprise efficiency and automation capabilities.",
+      "title": "Anthropic's encryption paper demystified",
+      "body": "Anthropic's recent cryptography publication has sparked intense speculation about its real-world implications. The paper addresses quantum-resistant encryption but requires careful interpretation.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-01",
+      "topic": "AI"
+    },
+    {
+      "title": "Steam Next Fest canceled over AI slop",
+      "body": "Valve canceled February's Steam Next Fest due to being overwhelmed by low-quality AI-generated game submissions. The platform struggles with managing proliferation of AI-generated content.",
       "source": "Ars Technica",
       "publishedAt": "2026-11-30",
       "topic": "AI"
     },
     {
-      "title": "Anthropic delays model training for safety",
-      "body": "Anthropic paused AI model training to address safety and self-improvement concerns. The company prioritizes responsible development despite market pressure.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "OpenAI says Apple crushing hardware ambitions",
-      "body": "OpenAI accuses Apple of competitive pressure against its hardware initiatives. The dispute reflects tension between major tech players in AI devices.",
+      "title": "Amazon launches AI agent productivity software",
+      "body": "Amazon released new productivity software powered by AI agents for enterprise tasks. The tool represents another major tech company's push into AI-driven workplace automation.",
       "source": "Ars Technica",
       "publishedAt": "2026-11-30",
       "topic": "AI"
