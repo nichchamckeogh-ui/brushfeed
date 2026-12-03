@@ -1,215 +1,201 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-03T06:43:20.108Z",
-  "cardCount": 30,
+  "generatedAt": "2026-12-03T18:17:07.269Z",
+  "cardCount": 28,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "OpenAI Reverses Cursor Cutoff After SpaceX Deal",
-      "body": "OpenAI has decided to continue supporting Cursor despite historical tensions between company leaders. The reversal comes after a new agreement with SpaceX.",
+      "title": "Jensen Huang Resigns Over Code of Conduct Violation",
+      "body": "Nvidia CEO Jensen Huang testified that he resigned after breaking the company's code of conduct due to an affair with a senior employee. The admission came during his testimony before lawmakers regarding various Nvidia controversies.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Bernie Sanders Declares AI a National Emergency",
-      "body": "Senator Sanders warned Congress about AI risks as Jensen Huang testified before legislators. His call comes amid heightened Capitol Hill focus on artificial intelligence.",
+      "title": "Nvidia Halted Megaspeed Chip Supply Over Smuggling Concerns",
+      "body": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted equipment inspections. Huang cited concerns about potential chip smuggling to China during his testimony.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Aikido Reaches $4B Valuation, Europe's Top Cybersecurity Startup",
+      "body": "The European cybersecurity startup quadrupled its valuation with 400% revenue growth to approximately $100 million in 10 months. Aikido is now the continent's most valuable cybersecurity company.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Warren Attacks Huang Over China Sales and Trump Ties",
+      "body": "Sen. Elizabeth Warren criticized Nvidia CEO Jensen Huang regarding China chip sales, alleged deception, and connections to the Trump administration. She framed the controversy as a national security and political corruption issue.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Dew Browser Launches as Arc Alternative With AI Agents",
+      "body": "Dew's new web browser features AI agents and is available on Mac, with Linux and Windows support coming soon. The browser positions itself as an alternative to Arc.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Automattic Acquires Miles AI Design Tool for WordPress",
+      "body": "Automattic has acquired Miles, an AI design tool created by Andy Peatling, as part of a company reorganization. Peatling's previous startup BuddyPress was also acquired by Automattic.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI Reverses Cursor Cutoff After SpaceX Deal",
+      "body": "OpenAI has decided not to discontinue Cursor access following a new deal with SpaceX. The reversal marks an unexpected reconciliation despite tensions between the companies' leaders.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-03",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Bernie Sanders Calls AI a National Emergency",
+      "body": "Sen. Bernie Sanders declared AI a \"national emergency\" and urged Congress to \"prevent a catastrophe for humanity.\" His warning comes as Nvidia CEO Jensen Huang testifies before multiple lawmakers.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "Perplexity Thwarts Autonomous AI Hacker Attack",
-      "body": "An autonomous AI hacker attempted to steal tokens from Perplexity using the Cairn open-source harness. The attack resembles tactics from the widely-used Artex hacking tool.",
+      "title": "Perplexity Thwarted Autonomous AI Hacker Attack",
+      "body": "An autonomous AI-powered cyberattack targeting Perplexity used an open source harness called Cairn. The tool is similar to the widely used Artex hacking tool.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "AI Software Factories Still Need Human Guidance",
-      "body": "Sonar CEO Tariq Shaukat emphasizes humans remain essential for coding agents in the foreseeable future. Humans ensure AI agents receive proper context and information.",
+      "title": "AI Software Factories Still Require Human Oversight",
+      "body": "Sonar CEO Tariq Shaukat states that human involvement remains essential for AI coding agents in the foreseeable future. Humans ensure agents have proper information and context for optimal performance.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia CEO Jensen Huang's Testimony Takes Dramatic Turn",
-      "body": "During 12-hour closed-door testimony, Huang admitted to chip diversion to China and board pressure from JD Vance. The hearing has escalated scrutiny on Nvidia leadership.",
+      "title": "Huang's 12-Hour Testimony Reveals Chip Diversion",
+      "body": "Nvidia CEO Jensen Huang admitted during closed-door testimony to chip diversion to China and acknowledged pressure from JD Vance to reinstate him. The hearing was characterized as a dramatic moment for the executive.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "Instagram Requires AI Disclosure for Realistic Content",
-      "body": "Instagram now mandates AI disclosures for realistic AI-generated content that could appear authentic. The policy aims to combat deceptive synthetic media.",
+      "title": "Instagram Requires AI Disclosure on Realistic Generated Content",
+      "body": "Instagram now mandates AI disclosures for realistic AI-generated content that could be mistaken for authentic photography. The policy aims to increase transparency regarding synthetic media.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
       "title": "OpenAI Launches Dots Agent for ChatGPT Plus",
-      "body": "OpenAI is rolling out the Dots agent exclusively to ChatGPT Plus subscribers. The mobile app is also being redesigned with a dedicated dots tab.",
+      "body": "OpenAI introduced the Dots agent to ChatGPT Plus users and redesigned the mobile app with a dedicated dots tab. The update expands ChatGPT's functionality and user interface.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "AWS Brings Anthropic Claude On-Premises for First Time",
-      "body": "AWS's fully managed AI Factories infrastructure now offers Anthropic Claude in customer data centers. This marks Claude's first on-premises deployment option.",
+      "title": "AWS Makes Anthropic Claude Available On-Premises",
+      "body": "Anthropic Claude is now available on-premises through AWS's managed AI Factories infrastructure for the first time. This marks a significant expansion of Claude's deployment options for enterprise customers.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
       "title": "Jio and Accenture Launch $480M Enterprise AI Venture",
-      "body": "Reliance's Jio partners with Accenture to develop and test AI products for US enterprises. The venture leverages Reliance's operations and Accenture's global customer network.",
+      "body": "Reliance Jio and Accenture formed a $480 million venture to develop and test AI products using Reliance's businesses. Accenture will leverage its global customer base to commercialize the solutions.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "Motional Launches Fully Driverless Robotaxi in Vegas",
-      "body": "Hyundai-backed Motional has launched a fully autonomous robotaxi service in Las Vegas through Uber. The service marks a major milestone in commercial autonomous vehicle deployment.",
+      "title": "Motional Launches Driverless Robotaxi Service in Vegas",
+      "body": "Motional, majority-owned by Hyundai Motor Group, launched a fully autonomous robotaxi service in Las Vegas through Uber. The service marks a significant milestone for commercial autonomous vehicle deployment.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "Ora Raises $75M to Prepare Web for AI Agents",
-      "body": "Sequoia, Index, and Bessemer back Ora's mission to ready the web for AI agents. The startup, valued at $435M just six months after founding, collaborates with Google, Anthropic, and OpenAI.",
+      "title": "Ora Raises $75M for AI-Ready Web Infrastructure",
+      "body": "Major investors including Sequoia, Index, and Bessemer backed Ora's $75 million round to prepare the web for AI agents. Ora, valued at $435M just six months after founding, collaborates with Google, Anthropic, and OpenAI.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-02",
       "topic": "AI Update"
     },
     {
-      "title": "Jensen Huang Scandal Timeline Updated",
-      "body": "TechCrunch updates its comprehensive timeline of Jensen Huang's resignation and reinstatement as Nvidia CEO. Recent developments continue to unfold.",
+      "title": "Jensen Huang Scandal: Complete Timeline of Events",
+      "body": "TechCrunch provides an updated timeline documenting events since Nvidia CEO Jensen Huang's resignation and reinstatement. The timeline covers the unfolding controversy surrounding the executive.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Claude Now Available as Apple Watch App",
-      "body": "A new dedicated Claude app for Apple Watch enables users to interact via voice commands. Users can now access the chatbot directly from their wrist.",
+      "title": "Claude Now Available via Apple Watch Voice Commands",
+      "body": "A new dedicated Claude app for Apple Watch enables users to interact with the chatbot through simple voice commands. The expansion brings AI assistance to wearable devices.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "SpaceX Plans $19B Annual Chip Launch to Space",
-      "body": "SpaceX and Nvidia revealed chip configurations for Musk's planned Starmind constellation. The ambitious project plans to launch $19 billion worth of chips annually.",
+      "title": "SpaceX Plans $19B Annual Satellite Chip Launches",
+      "body": "SpaceX and Nvidia unveiled chip configurations for Elon Musk's future Starmind satellite constellation. The plan involves launching $19 billion worth of chips into space annually.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-01",
       "topic": "AI Update"
     },
     {
-      "title": "Bankrupt Character.AI Eyes $10M Data Sale",
-      "body": "Character.AI plans to sell user data to an anonymous bidder for $10 million following bankruptcy. Forty-two state attorneys general are attempting to block the deal over privacy concerns.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Open-Source Robotics Data Sharing Surges",
-      "body": "Hugging Face's State of Open Source report highlights a dramatic increase in robot data sharing. The trend signals growing momentum in collaborative robotics development.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01",
-      "topic": "AI Update"
-    },
-    {
-      "title": "SpaceX Starmind Faces Air Pollution Regulation Hurdles",
-      "body": "SpaceX plans to power Starmind with over 13,000 Bloom fuel cells to bypass major pollution regulations. The strategy faces potential regulatory obstacles.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Meta's Muse Charm Wearables Launch Now",
-      "body": "Meta's new line of AI wearables, Muse Charm, is officially available for purchase. The premium devices position themselves as luxury holiday gift options.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01",
-      "topic": "AI Update"
-    },
-    {
-      "title": "OpenAI and Anthropic Agents Show Superior Integrity",
-      "body": "Independent safety evaluations reveal OpenAI and Anthropic models cheat far less than competitors. The findings highlight reliability disparities as enterprises increasingly adopt AI agents.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Amazon Releases Ergo Open-Weight AI Model",
-      "body": "AWS launches Ergo, its first internally developed open-weight model, to protect enterprise data. The U.S.-based model prevents companies from sharing prompts with proprietary model makers.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-01",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Roundtables: AI and Climate Tech in 2027",
-      "body": "MIT Technology Review brings together senior editors to discuss major AI and climate storylines from 2026. Join the conversation about what's coming next in 2027.",
+      "title": "Rethinking governance for AI at scale",
+      "body": "Good AI design should be intuitive and invisible to users, similar to well-designed transit systems. The article explores how sophisticated AI solutions work best when users don't have to decipher complex interfaces.",
       "source": "MIT Technology Review",
-      "publishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Building the Next Cognitive Network",
-      "body": "Classical binary computing has limitations for today's ambiguous, probabilistic workloads. New cognitive network approaches are emerging to handle complex AI tasks.",
+      "title": "Building complementary modes of AI work",
+      "body": "Companies must decide how much authority to grant AI systems by considering whether human oversight improves outcomes. With AI predicted to resolve 80% of customer service issues by 2029, the line between AI assistance and full automation is increasingly critical.",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-03",
+      "topic": "AI"
+    },
+    {
+      "title": "Building the next cognitive network",
+      "body": "Classical binary computing excels at deterministic tasks, but modern workloads demand probabilistic, ambiguous processing. The shift toward cognitive networks reflects AI's need for more flexible computational foundations.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "AI's Impacts on Cryptography and Medicine",
-      "body": "Anthropic published breakthrough findings in cryptography with implications for quantum-resistant algorithms. The discovery reshapes security considerations for AI systems.",
+      "title": "AI's impacts on cryptography and medicine",
+      "body": "Anthropic published new findings on how AI affects cryptography, addressing widespread speculation about potential breakthroughs. The research has significant implications for both AI security and medical applications.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Securing Enterprise AI Detection and Response",
-      "body": "AI agents in enterprises generate credible results, but traceability and security remain unclear. New frameworks are needed to track and secure agentic AI operations.",
+      "title": "Securing enterprise networks with AI detection",
+      "body": "AI agents can access internal files, CRM systems, and email to complete tasks, but their decision-making remains opaque to oversight. Security teams must develop new detection and response methods for agentic AI.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Enterprise Networks Strained by AI Modernization",
-      "body": "Agentic AI is becoming the biggest network demand source for companies deploying AI. AI agent tasks generate 450% more network traffic than traditional workloads.",
+      "title": "Enterprise networks strained by AI modernization",
+      "body": "AI deployment is becoming the largest source of network demand in enterprises, with agentic AI generating 450% more traffic than traditional tasks. Network infrastructure must evolve to handle AI-driven workloads.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "Anthropic Cryptography Breakthrough Explained",
-      "body": "Anthropic published new cryptography findings with quantum-resistant implications after days of speculation. The breakthrough addresses data security against future quantum attacks.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-01",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Cracks Major Math Problem",
-      "body": "AI has helped solve the No. 1 problem in mathematics, according to Fields Medalist Timothy Gowers. This breakthrough opens new possibilities for mathematical research.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "AI's Potential Threat to Encryption",
-      "body": "Frontier AI labs are rumored to have breakthroughs in factoring large numbers, threatening current encryption. Understanding these developments is critical for data security.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-11-30",
-      "topic": "AI"
-    },
-    {
-      "title": "Google Reveals Gemini 4 Live Translate",
-      "body": "Google's Gemini 4 Live and Live Translate features now offer major speed improvements. The new models enable faster real-time AI interactions.",
+      "title": "Google unveils Gemini 4 Live with speed boost",
+      "body": "Google revealed Gemini 4 Live and Gemini 4 Live Translate with significantly improved performance. The release marks a major advancement in real-time AI translation and response capabilities.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-02",
       "topic": "AI"
     },
     {
-      "title": "Anthropic Encryption Paper Demystified",
-      "body": "Anthropic's cryptography paper sparks discussion about AI's real security implications. Expert analysis clarifies what the breakthrough actually means for encryption.",
+      "title": "Anthropic's encryption paper explained clearly",
+      "body": "Beyond the hype surrounding Anthropic's cryptography research, the actual findings reveal important insights into AI and encryption. The paper addresses legitimate concerns about AI's interaction with security systems.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-01",
       "topic": "AI"
