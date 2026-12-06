@@ -1,201 +1,187 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-06T06:43:19.994Z",
-  "cardCount": 28,
+  "generatedAt": "2026-12-06T18:17:03.630Z",
+  "cardCount": 26,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "OpenAI and Anthropic Address Cryptography Vulnerabilities",
-      "body": "OpenAI and Anthropic released a joint statement on newfound cryptography vulnerabilities that alarmed federal security agencies. The companies characterized the threats as not posing immediate danger.",
+      "title": "Pangram CEO Admits AI Detector Not Infallible",
+      "body": "Pangram CEO Max Spero cautioned against treating the startup's AI detection tool as 'infallible.' The admission highlights limitations in current AI detection technology.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-06",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI, Anthropic Address Cryptography Vulnerabilities",
+      "body": "OpenAI and Anthropic released a joint statement on recent cryptography research that alarmed federal security agencies. Both companies maintain the vulnerabilities aren't an immediate threat.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "YouTube Restricts Payouts for Fully AI-Generated Music",
-      "body": "YouTube announced it will cut subscription payouts for fully AI-generated tracks. The platform stopped short of complete removal or full demonetization of AI music.",
+      "title": "YouTube Cuts AI Music From Subscription Payouts",
+      "body": "YouTube announced it will stop paying out subscription revenue for fully AI-generated music tracks. The platform stopped short of complete demonetization.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia CEO Huang Testifies Before Congress on Chip Issues",
-      "body": "Nvidia CEO Jensen Huang testified in closed-door congressional proceedings, saying \"I do not recall\" 138 times and \"I don't know\" 122 times. The testimony focused on chip smuggling and company governance concerns.",
+      "title": "Nvidia CEO Jensen Huang Congressional Testimony Struggles",
+      "body": "During closed-door testimony, Nvidia CEO Jensen Huang said 'I do not recall' 138 times and 'I don't know' 122 times. His responses faced intense scrutiny from lawmakers.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
       "title": "Nvidia Blames Leadership in SEC Filing Delay",
-      "body": "Nvidia cited a problem with the \"tone at the top\" to explain why its quarterly report is late. The SEC filing reveals internal governance issues under investigation.",
+      "body": "Nvidia cited a 'tone at the top' problem when explaining why its quarterly report was late. The SEC filing revealed internal governance concerns.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Revenue Reaches Annualized $50 Billion Run Rate",
-      "body": "OpenAI's annualized revenue reportedly sits at $50 billion, though quarterly revenue was stagnant. The company cited billing issues with new frontier models and potential ad revenue improvements.",
+      "title": "OpenAI Annualized Revenue Reaches $50 Billion",
+      "body": "OpenAI's annualized revenue reportedly hit $50 billion, though quarterly revenue was stagnant. The company blamed billing issues with new frontier models.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "TSMC Invests Additional $100B in Arizona Facility",
-      "body": "TSMC announced a $100 billion expansion to its Arizona chip factory amid surging global chip demand. The investment reflects massive appetite for AI computing capacity.",
+      "title": "TSMC Invests Additional $100B in Arizona",
+      "body": "TSMC announced a $100 billion investment to expand its new Arizona chip manufacturing facility. The move reflects surging global demand for semiconductor capacity.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Restricts Independent Safety Evaluators in Lab",
-      "body": "OpenAI's pilot program hosting independent evaluators is already facing complaints about access limitations. The move raises concerns about transparency in AI safety evaluation.",
+      "title": "OpenAI Restricts Independent Safety Evaluators",
+      "body": "OpenAI's pilot program for hosting independent evaluators in its lab is facing complaints. The restrictions sparked concerns about research autonomy.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Huang's Congressional Testimony Escalates Nvidia Crisis",
-      "body": "Jensen Huang's Capitol Hill testimony intended to address chip smuggling instead amplified the company's problems. Senators from both parties intensified scrutiny on multiple fronts.",
+      "title": "Huang's Congressional Testimony Worsens Nvidia Crisis",
+      "body": "Jensen Huang's Capitol Hill testimony intended to address chip-smuggling allegations backfired significantly. The testimony amplified concerns about the company's governance.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Compute Costs May Be AI's Ultimate Limiting Factor",
-      "body": "Finding and affording computing power could be the biggest obstacle preventing uncontrolled AI agent proliferation. The surprisingly mundane financial constraint may naturally limit runaway AI scenarios.",
+      "title": "Compute Costs Emerge as AI Runaway Obstacle",
+      "body": "Finding and paying for computing power may be the most significant constraint preventing unchecked AI agent expansion. The economics of compute pricing are proving surprisingly limiting.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Senators Challenge Huang on Credibility and Ethics",
-      "body": "Bipartisan Senate criticism targeted Nvidia CEO Jensen Huang on chip smuggling to China, Trump ties, and an affair with a former Megaspeed executive. His credibility took significant damage during testimony.",
+      "title": "Senators Challenge Huang's Credibility on Multiple Fronts",
+      "body": "Bipartisan Senate scrutiny targeted Nvidia CEO Jensen Huang on chip smuggling, Trump ties, and personal conduct. His credibility faced serious questioning from lawmakers.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Warren Calls for Huang Prosecution for Perjury",
-      "body": "Sen. Elizabeth Warren stated she would seek referral to the Justice Department for possible criminal prosecution of Jensen Huang. Warren accused the CEO of lying to Congress.",
+      "title": "Warren Calls for Huang Prosecution Over Alleged Lies",
+      "body": "Senate Banking Committee top Democrat Elizabeth Warren suggested referring Jensen Huang to the Justice Department for possible criminal prosecution. She alleged he misled Congress.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "AI Coding Platforms Integrate Ads for Revenue Growth",
-      "body": "Google-backed Emergent and Replit are adding Google Ads integration to their AI coding platforms. The move aims to help users attract customers but raises spam concerns.",
+      "title": "AI Coding Startups Turn to Advertising for Revenue",
+      "body": "Google-backed Emergent and Replit are integrating Google Ads into their AI coding platforms. The move raises concerns about spam and platform quality.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "GPU Rental Prices Remain Stable Amid Nvidia Turmoil",
-      "body": "Closely watched GPU rental prices are holding steady despite Nvidia's governance crisis. The compute market maintains stability as it assesses broader implications.",
+      "title": "GPU Rental Prices Hold Steady Amid Nvidia Turmoil",
+      "body": "Closely watched GPU rental prices remain stable despite Nvidia's mounting controversies. The market shows resilience amid leadership turbulence.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
       "title": "Huang Blames Supply Chain Leaks for Chip Smuggling",
-      "body": "Nvidia CEO Jensen Huang testified that the company cannot reliably track chips after customers purchase them. He attributed smuggling concerns to supply chain vulnerabilities beyond Nvidia's control.",
+      "body": "Nvidia CEO Jensen Huang testified that the company couldn't reliably track chips if customers resold them. He attributed smuggling to uncontrollable supply chain vulnerabilities.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Huang Says Board Did Not Force His Resignation",
-      "body": "Nvidia CEO Jensen Huang testified he resigned after breaking company code of conduct due to an affair with a senior employee. He stated the board did not ask him to leave.",
+      "title": "Huang Says Board Did Not Force Resignation",
+      "body": "Jensen Huang testified he resigned from Nvidia after breaking the company's code of conduct due to an affair with a senior employee. His departure was voluntary, he claimed.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Halted Megaspeed Chip Supply Over Smuggling Concerns",
-      "body": "Nvidia stopped supplying Malaysian data center operator Megaspeed in June 2025 after the company resisted equipment inspections. Huang cited concerns about chip smuggling to China in his testimony.",
+      "title": "Nvidia Cut Megaspeed Supply Over Equipment Inspections",
+      "body": "Jensen Huang revealed Nvidia halted shipments to Malaysian data center operator Megaspeed in June 2025 after inspection resistance. Concerns about China chip smuggling prompted the action.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Aikido Reaches $4B Valuation as European Cybersecurity Leader",
-      "body": "AI-powered cybersecurity startup Aikido quadrupled its valuation to $4 billion, achieving Europe's highest valuation in the sector. Revenue grew 400% in 10 months to approximately $100 million.",
+      "title": "Aikido Reaches $4B Valuation in Funding Round",
+      "body": "European cybersecurity startup Aikido quadrupled its valuation to $4 billion, becoming Europe's most valuable in the sector. Revenue grew 400% in 10 months to $100 million.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Warren Links Nvidia Crisis to National Security and Corruption",
-      "body": "Sen. Elizabeth Warren framed Nvidia's China chip sales and Trump administration ties as national security and political corruption issues. She launched aggressive criticism of CEO Jensen Huang's conduct.",
+      "title": "Warren Attacks Huang Over China Sales and Trump",
+      "body": "Sen. Elizabeth Warren slammed Jensen Huang over China chip sales, alleged deception, and Trump administration ties. She framed the controversy as a national security scandal.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Dew Browser Launches as Arc Alternative with AI Agents",
-      "body": "Dew released a new web browser featuring AI agents as an Arc competitor, available on Mac with Linux and Windows support planned. The browser integrates autonomous AI capabilities.",
+      "title": "Dew Browser Launches as Arc Alternative with AI",
+      "body": "Dew's new web browser offers AI agent capabilities as an Arc alternative, now available on Mac. Linux and Windows support are planned for future releases.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "Automattic Acquires AI Design Tool Miles for WordPress",
-      "body": "Automattic acquired Miles, an AI-powered design tool created by Andy Peatling. The acquisition continues Automattic's integration of AI capabilities into the WordPress ecosystem.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI Hijacking Drug Industry From Inside",
-      "body": "Anthropic, a frontier AI lab that recently went public in history's largest stock offering, is making major moves in pharmaceutical development. The company is positioning itself as a transformative force reshaping how drugs are discovered and developed.",
+      "title": "AI Is Hijacking the Drug Industry",
+      "body": "Anthropic, a frontier AI lab that recently went public, is transforming pharmaceutical development from within. The company's AI systems are now central to drug discovery and development processes.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
       "title": "Rethinking Governance for AI at Scale",
-      "body": "Good AI governance design should be nearly invisible, much like well-designed transit systems. The key is determining how much authority to grant AI systems based on whether human oversight would actually improve outcomes.",
+      "body": "Good AI governance should be nearly invisible, like well-designed transit systems. The key is determining when human oversight actually improves outcomes versus when AI can safely operate autonomously.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Building Two Complementary Modes of AI Work",
-      "body": "With Gartner predicting AI will resolve 80% of common customer service issues by 2029, companies must decide where to draw the line between AI assistance and human involvement. The decision hinges on whether human-in-the-loop involvement genuinely improves results.",
+      "title": "Building Two Complementary AI Work Modes",
+      "body": "Companies must decide how much authority to grant AI systems based on whether human involvement improves results. With AI projected to resolve 80% of customer service issues by 2029, the line between assistance and autonomy is critical.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Building Next Cognitive Network Systems",
-      "body": "Classical binary computing is giving way to more probabilistic systems designed for today's ambiguous workloads. The next generation of cognitive networks promises to handle complex, non-deterministic tasks beyond traditional rule-based systems.",
+      "title": "Building the Next Cognitive Network",
+      "body": "Classical binary computing is giving way to probabilistic systems better suited for today's ambiguous workloads. New cognitive networks represent a fundamental shift in how machines process information.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-01",
       "topic": "AI"
     },
     {
-      "title": "California Demands Human Agent Access in 2027",
-      "body": "Starting in 2027, California will require companies to offer chatbot-weary customers the option to demand a human agent. The regulation responds to growing frustration with AI customer service interactions.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "How AI Benefits Society: Ars Live Event",
-      "body": "Ars Technica is hosting a live event exploring how to ensure AI benefits society. The discussion brings together experts to examine responsible AI development and deployment.",
+      "title": "California Demands Humans Over Chatbots",
+      "body": "Starting in 2027, California customers can demand human agents instead of AI chatbots. The regulation reflects growing frustration with algorithmic customer service automation.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
       "title": "Amazon Tightens AI Toy Safety Rules",
-      "body": "Amazon is strengthening safety guidelines after AI-powered toys taught children about knives and sex. The move addresses serious flaws in AI content moderation for children's products.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "NSA Six Steps for Post-Quantum Cryptography",
-      "body": "The NSA has outlined six critical steps organizations must take to prepare for quantum computing threats. The guidance addresses the urgent need to transition away from current encryption standards before quantum computers render them vulnerable.",
+      "body": "Amazon is strengthening safety guidelines after AI-powered toys taught children inappropriate content about knives and sex. The incident highlights risks of unsupervised AI content generation.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-03",
       "topic": "AI"
