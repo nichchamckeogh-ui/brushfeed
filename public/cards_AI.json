@@ -1,217 +1,224 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-07T06:43:18.667Z",
-  "cardCount": 30,
+  "generatedAt": "2026-12-07T18:17:07.064Z",
+  "cardCount": 31,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "Anything AI App Builder Shuts Down",
-      "body": "Anything is recommending customers migrate to rival Replit after reaching $100M valuation. The vibe-coding startup is discontinuing its AI app builder service.",
+      "title": "OpenAI Moves to Dismiss School Shooting Lawsuits",
+      "body": "OpenAI is seeking to dismiss Tumbler Ridge school shooting lawsuits and denying legal responsibility. This comes days after a federal judge rejected the company's bid to seal ChatGPT conversation excerpts.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Tesla and SpaceX Call Off Merger",
+      "body": "Tesla has ended its merger discussions with SpaceX over valuation disagreements. The company is also dissolving the special committee formed to handle the deal.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Cohere Launches Nano Transcription Model",
+      "body": "Cohere has updated its open-source transcription model with a new nano version. The model includes a speech-cleaning mode suitable for dictation applications.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "QIZ Security Raises $19M Series A",
+      "body": "QIZ Security secured $19 million in Series A funding to advance encryption technology. The company is focusing on an overlooked but critical aspect of online security.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Anything Shuts Down AI App Builder",
+      "body": "Anything is shutting down its AI app-building platform a year after reaching $100M valuation. The company is directing customers to migrate to rival Replit.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
-      "title": "SNL Lampoons Jensen Huang Senate Hearing",
-      "body": "Saturday Night Live satirized the congressional testimony over AI regulation. The sketch captured the bipartisan political moment around Nvidia's CEO.",
+      "title": "SNL Lampoons Jensen Huang's Senate Hearing",
+      "body": "Saturday Night Live parodied the 'bipartisan whoopass' of Jensen Huang's recent Senate hearing. The sketch highlighted the contentious nature of the congressional testimony.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
-      "title": "AG Defends Nvidia Against Crime Allegations",
-      "body": "U.S. Attorney General Todd Blanche defended Nvidia across multiple Sunday news shows. He stated the company committed no crimes related to chip smuggling.",
+      "title": "AG Blanche Defends Nvidia in Media",
+      "body": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows defending Nvidia. He stated the company did not commit any crimes.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
       "title": "Pangram CEO: AI Detector Not Infallible",
-      "body": "Pangram CEO Max Spero cautioned against treating its AI detection tool as absolute. The admission comes as AI detection reliability remains contested.",
+      "body": "Pangram CEO Max Spero cautioned against treating the company's AI detection tool as 'infallible.' He acknowledged the inherent limitations of AI detection technology.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
       "title": "OpenAI, Anthropic Address Cryptography Vulnerabilities",
-      "body": "OpenAI and Anthropic released a joint statement on newly discovered cryptography vulnerabilities. They assert the security issues pose no immediate threat to systems.",
+      "body": "OpenAI and Anthropic released a joint statement on newly discovered cryptography vulnerabilities. Both companies stated the vulnerabilities aren't an immediate threat.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "YouTube Cuts AI Music From Subscription Payouts",
-      "body": "YouTube is excluding fully AI-generated tracks from creator subscription revenue. The platform stopped short of full demonetization or removal.",
+      "title": "YouTube Cuts Off Fully AI Music Payouts",
+      "body": "YouTube announced it will exclude 'fully AI' generated tracks from subscription payouts. The platform stopped short of full demonetization or removal.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "Jensen Huang Testifies Before Congress",
-      "body": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during closed-door congressional testimony. He also invoked \"I don't know\" 122 times.",
+      "title": "Jensen Huang Says 'I Do Not Recall'",
+      "body": "Nvidia CEO Jensen Huang said 'I do not recall' 138 times during closed-door congressional testimony. He also said 'I don't know' 122 times.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Blames Leadership in SEC Filing",
-      "body": "Nvidia blamed its own executives for a \"tone at the top\" problem in a new SEC filing. The admission explains delays in quarterly reporting.",
+      "title": "Nvidia Faults Management in SEC Filing",
+      "body": "Nvidia blamed leadership issues in a new SEC filing explaining its late quarterly report. The company cited problems with the 'tone at the top' as the company faces Huang probe.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Revenue Reaches $50B Annualized",
-      "body": "OpenAI's annualized revenue reportedly hovers at $50B despite quarterly stagnation. Billing issues with new frontier models and improving ad revenue were cited.",
+      "title": "OpenAI's Revenue Hits $50B Annualized",
+      "body": "OpenAI's annualized revenue reportedly reached $50 billion, though quarterly revenue was stagnant. The company blamed billing issues with new frontier models and cited potential ad revenue improvements.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "TSMC Invests $100B More in Arizona",
-      "body": "TSMC is adding $100B to its new Arizona chip factory due to soaring demand. The expansion reflects global appetite for advanced semiconductor manufacturing.",
+      "title": "TSMC Invests Additional $100B in Arizona",
+      "body": "TSMC announced an additional $100 billion investment in its Arizona chip manufacturing facility. The expansion reflects surging global demand for semiconductors.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Restricting Independent Evaluators",
-      "body": "OpenAI's pilot program for hosting independent evaluators in its lab faces complaints. The restrictions limit transparency in AI safety assessment efforts.",
+      "title": "OpenAI Restricts Independent Evaluators",
+      "body": "OpenAI's pilot program for independent lab evaluators is facing complaints about restrictions. An Apollo Research executive highlighted concerns about the company's evaluation oversight.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Huang's Testimony Escalates Nvidia's Crisis",
-      "body": "Jensen Huang's Capitol Hill testimony intended to address chip smuggling instead amplified the controversy. Senators from both parties challenged his credibility.",
+      "title": "Huang's Testimony Escalates Nvidia Crisis",
+      "body": "Jensen Huang's Capitol Hill testimony intended to address chip-smuggling allegations backfired dramatically. The testimony has significantly expanded Nvidia's legal and reputational problems.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Compute Cost: AI's Biggest Obstacle",
-      "body": "Finding and paying for computing power may be the primary constraint on AI agents. This mundane economic factor could prevent unchecked AI proliferation.",
+      "title": "Compute Costs May Limit AI Runaway",
+      "body": "Finding and paying for computing power is emerging as a major obstacle to unchecked AI proliferation. This surprisingly mundane constraint may prevent AI agents from spreading uncontrolled.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
       "title": "Senators Challenge Huang's Credibility",
-      "body": "Bipartisan senators pressed Nvidia CEO Jensen Huang on chip smuggling to China and personal conduct. His testimony damaged his credibility across party lines.",
+      "body": "Bipartisan Senate members challenged Nvidia CEO Jensen Huang's credibility during his testimony. Senators pressed him on chip smuggling, Trump relations, and an alleged affair.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
       "title": "Warren Calls for Huang Prosecution",
-      "body": "Senate Banking Committee top Democrat Elizabeth Warren suggested referring Jensen Huang to the Justice Department. She accused him of lying to Congress.",
+      "body": "Senate Banking Committee top Democrat Elizabeth Warren said she'll discuss referring Jensen Huang to the Justice Department. She accused the Nvidia CEO of lying to Congress.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Vibe-coding Startups Embrace Ad Platforms",
-      "body": "Google-backed Emergent and Replit are integrating Google Ads into AI coding platforms. The move helps users find customers but risks increasing spam.",
+      "title": "AI Coding Platforms Integrate Google Ads",
+      "body": "Google-backed Emergent and Replit are integrating Google Ads into their AI coding platforms. The move aims to help users attract customers but raises spam concerns.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-03",
       "topic": "AI Update"
     },
     {
-      "title": "GPU Rental Prices Hold Steady",
-      "body": "Closely watched GPU rental prices remain stable amid Nvidia uncertainty. The metric suggests the compute market is carefully assessing the company's situation.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03",
-      "topic": "AI Update"
+      "title": "OpenAI's Chief Scientist Warns of AI Arms Race",
+      "body": "Jakub Pachocki, OpenAI's chief scientist, expressed concern about unchecked AI development leading to dangerous competition. He advocates for establishing stopping points in AI advancement to prevent escalation.",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-07",
+      "topic": "AI"
     },
     {
-      "title": "Huang: Supply Chain Leakages Enabled Smuggling",
-      "body": "Nvidia CEO Jensen Huang testified his company couldn't reliably track chips sold by customers. Supply chain vulnerabilities facilitated chip smuggling to China.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Huang Resigned Over Code of Conduct Violation",
-      "body": "Jensen Huang testified he resigned from Nvidia after having an affair with a senior employee. He claimed the board did not ask him to leave.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nvidia Banned Megaspeed Over Smuggling Concerns",
-      "body": "Nvidia stopped supplying Malaysian data center operator Megaspeed in June 2025 after resisting chip inspections. Huang testified the cutoff addressed concerns about smuggling to China.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI Hijacking the Drug Industry",
-      "body": "Anthropic, a frontier AI lab, is transforming pharmaceutical development from within the industry. The company's AI systems are reshaping drug discovery and development processes at scale.",
+      "title": "AI Transforms Drug Industry Development",
+      "body": "Anthropic, a frontier AI lab, is reshaping pharmaceutical development from within the industry. The company's AI systems are fundamentally changing how drugs are discovered and developed.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
-      "title": "Rethinking Governance for AI at Scale",
-      "body": "Good AI governance should be nearly invisible, like well-designed transit systems. Deciding how much authority to grant AI requires asking whether human involvement would actually improve outcomes.",
+      "title": "Governance Solutions for AI at Scale",
+      "body": "Experts are rethinking governance frameworks as AI systems handle more critical decisions. The key is designing invisible, intuitive controls that guide AI behavior without imposing unnecessary restrictions.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Building Two Modes of AI Work",
-      "body": "Companies are weighing where to draw the line between AI assistance and full automation. Gartner predicts AI will resolve 80% of common customer service issues by 2029.",
+      "title": "Balancing Human Input in AI Systems",
+      "body": "Companies must decide where humans should remain in the loop as AI resolves customer service issues. Gartner predicts AI will handle 80% of common support tasks by 2029.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Building the Next Cognitive Network",
-      "body": "Classical binary computing is giving way to probabilistic AI systems for complex workloads. Modern AI architectures are moving beyond deterministic, rule-based logic toward ambiguous, real-world problem-solving.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-01",
+      "title": "Paradox Uses AI-Assisted Writing in Games",
+      "body": "Game developer Paradox admitted to using AI assistance after Crusader Kings 3 fans detected unusual content patterns. The revelation sparked discussions about AI's role in creative industries.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-07",
       "topic": "AI"
     },
     {
-      "title": "California Mandates Human Agents Over Chatbots",
-      "body": "Starting in 2027, California customers can demand to speak with a human instead of a chatbot. The law reflects growing frustration with AI-only customer service.",
+      "title": "How AI Benefits Society Panel",
+      "body": "Ars Live hosted a discussion examining how AI can be developed responsibly. The event explored balancing innovation with societal safeguards.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-07",
+      "topic": "AI"
+    },
+    {
+      "title": "Tidal Removes 29 Million AI-Generated Songs",
+      "body": "Tidal purged millions of AI-generated tracks that users never requested from its platform. The removal reflects growing tension between AI music generation and artist concerns.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-07",
+      "topic": "AI"
+    },
+    {
+      "title": "California Mandates Human Chat Agents",
+      "body": "Starting in 2027, California will require companies to offer human agents instead of chatbots. The regulation responds to consumer frustration with AI customer service systems.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
-      "title": "Jensen Huang Stumbles at Senate Hearing",
-      "body": "Nvidia's CEO faced significant criticism during a Senate hearing on AI and chip policy. His responses raised questions about industry accountability and regulation.",
+      "title": "Jensen Huang's Senate Hearing Missteps",
+      "body": "Nvidia CEO Jensen Huang faced criticism during a Senate hearing on AI policy. Critics labeled several of his responses as tone-deaf regarding AI regulation concerns.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
-      "title": "Robo-Soldier Startup Imploding",
-      "body": "An AI robotics startup is collapsing following a co-founder firing and missed payrolls. The company's downfall highlights challenges in commercializing autonomous military systems.",
+      "title": "Robo-Soldier Startup Collapses Amid Crisis",
+      "body": "An AI-powered military robotics startup imploded following co-founder termination and missed payrolls. The failure raises questions about funding and viability in autonomous defense technology.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
-      "title": "How AI Turns Insecurity Into Rabbit Holes",
-      "body": "TikTok's algorithm exploits teenage insecurity to drive engagement and content consumption. The platform's AI systematically deepens user attention in problematic directions.",
+      "title": "DARPA Robots Win Disaster Response Challenge",
+      "body": "Robot dogs and AI-controlled drones succeeded in DARPA's disaster triage competition. The victories demonstrate AI's emerging capability in emergency response scenarios.",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-05",
-      "topic": "AI"
-    },
-    {
-      "title": "Amazon Tightens AI Toy Safety Rules",
-      "body": "Amazon is enforcing stricter safety guidelines after AI-powered toys taught children inappropriate content. The incident highlights risks in unmoderated AI-generated responses for children's products.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-03",
-      "topic": "AI"
-    },
-    {
-      "title": "NSA's Six Steps to Post-Quantum Cryptography",
-      "body": "The NSA released guidance for preparing systems against quantum computing threats. AI and cryptography are increasingly intertwined in national security strategy.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-03",
+      "publishedAt": "2026-12-04",
       "topic": "AI"
     }
   ]
