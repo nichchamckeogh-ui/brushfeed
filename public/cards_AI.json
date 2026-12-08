@@ -1,222 +1,201 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-07T18:17:07.064Z",
-  "cardCount": 31,
+  "generatedAt": "2026-12-08T06:43:18.612Z",
+  "cardCount": 28,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "OpenAI Moves to Dismiss School Shooting Lawsuits",
-      "body": "OpenAI is seeking to dismiss Tumbler Ridge school shooting lawsuits and denying legal responsibility. This comes days after a federal judge rejected the company's bid to seal ChatGPT conversation excerpts.",
+      "title": "Instinct and DoorDash Partner for AI Agent Deliveries",
+      "body": "Instinct and DoorDash have teamed up to bring AI-powered automation to food delivery. The partnership aims to enable AI agents to place and manage delivery orders autonomously.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-07",
       "topic": "AI Update"
     },
     {
-      "title": "Tesla and SpaceX Call Off Merger",
-      "body": "Tesla has ended its merger discussions with SpaceX over valuation disagreements. The company is also dissolving the special committee formed to handle the deal.",
+      "title": "Nvidia's Secret Beijing Deal Enabled Chinese AI Labs",
+      "body": "DeepSeek reportedly used technology from a secret Nvidia-China agreement to train frontier LLMs in 2024. The undisclosed deal helped Chinese AI labs accelerate their model development capabilities.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-07",
       "topic": "AI Update"
     },
     {
-      "title": "Cohere Launches Nano Transcription Model",
-      "body": "Cohere has updated its open-source transcription model with a new nano version. The model includes a speech-cleaning mode suitable for dictation applications.",
+      "title": "Suno Redefines AI-Generated Music Labeling Standards",
+      "body": "Suno introduced a new label for AI-generated music that doesn't necessarily indicate minimal AI involvement. The move reframes how the industry categorizes and discloses AI-created content.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-07",
       "topic": "AI Update"
     },
     {
-      "title": "QIZ Security Raises $19M Series A",
-      "body": "QIZ Security secured $19 million in Series A funding to advance encryption technology. The company is focusing on an overlooked but critical aspect of online security.",
+      "title": "OpenAI Seeks Dismissal of School Shooting Lawsuits",
+      "body": "OpenAI is moving to dismiss Tumbler Ridge school shooting lawsuits and denies legal responsibility. A federal judge rejected OpenAI's bid to seal ChatGPT conversation excerpts.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-07",
       "topic": "AI Update"
     },
     {
-      "title": "Anything Shuts Down AI App Builder",
-      "body": "Anything is shutting down its AI app-building platform a year after reaching $100M valuation. The company is directing customers to migrate to rival Replit.",
+      "title": "Tesla and SpaceX Call Off Proposed Merger",
+      "body": "Tesla has ended its merger discussions with SpaceX due to valuation disagreements. The company dissolved its special merger committee formed to handle negotiations.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Cohere Launches Nano Transcription Model Update",
+      "body": "Cohere released an updated transcription model featuring a speech-cleaning mode for dictation. The nano version offers more efficient processing for transcription tasks.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "QIZ Security Raises $19M for Encryption Solutions",
+      "body": "QIZ Security secured $19M in Series A funding to advance encryption technology. The startup addresses often-overlooked encryption gaps in online security infrastructure.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-07",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Anything Shuts Down AI App Builder Platform",
+      "body": "Anything is shutting down its AI app builder one year after hitting $100M valuation. The company is directing customers to migrate to competitor Replit.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
       "title": "SNL Lampoons Jensen Huang's Senate Hearing",
-      "body": "Saturday Night Live parodied the 'bipartisan whoopass' of Jensen Huang's recent Senate hearing. The sketch highlighted the contentious nature of the congressional testimony.",
+      "body": "Saturday Night Live parodied Jensen Huang's congressional testimony in a satirical sketch. The skit mocked the high-profile nature of the Nvidia CEO's Capitol Hill appearance.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
-      "title": "AG Blanche Defends Nvidia in Media",
-      "body": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows defending Nvidia. He stated the company did not commit any crimes.",
+      "title": "AG Blanche Defends Nvidia Against Crime Allegations",
+      "body": "U.S. Attorney General Todd Blanche defended Nvidia on multiple Sunday news programs. He stated the company has not committed any crimes related to recent allegations.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
-      "title": "Pangram CEO: AI Detector Not Infallible",
-      "body": "Pangram CEO Max Spero cautioned against treating the company's AI detection tool as 'infallible.' He acknowledged the inherent limitations of AI detection technology.",
+      "title": "Pangram CEO: AI Detector Not Infallible Tool",
+      "body": "Pangram CEO Max Spero cautioned against treating the startup's AI detection tool as perfect. He warned against relying solely on automated detection for AI content identification.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-06",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI, Anthropic Address Cryptography Vulnerabilities",
-      "body": "OpenAI and Anthropic released a joint statement on newly discovered cryptography vulnerabilities. Both companies stated the vulnerabilities aren't an immediate threat.",
+      "title": "OpenAI and Anthropic Address Cryptography Vulnerabilities",
+      "body": "OpenAI and Anthropic released a joint statement on new cryptography vulnerabilities. Both companies stated the vulnerabilities pose no immediate security threat currently.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "YouTube Cuts Off Fully AI Music Payouts",
-      "body": "YouTube announced it will exclude 'fully AI' generated tracks from subscription payouts. The platform stopped short of full demonetization or removal.",
+      "title": "YouTube Cuts Fully AI-Generated Tracks from Payouts",
+      "body": "YouTube announced it will exclude fully AI-generated music from subscription revenue payouts. The platform stopped short of removing or completely demonetizing AI tracks.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "Jensen Huang Says 'I Do Not Recall'",
-      "body": "Nvidia CEO Jensen Huang said 'I do not recall' 138 times during closed-door congressional testimony. He also said 'I don't know' 122 times.",
+      "title": "Jensen Huang Testimony Shows Heavy Memory Gaps",
+      "body": "Nvidia CEO Jensen Huang said \"I do not recall\" 138 times during closed-door congressional testimony. He also claimed \"I don't know\" 122 times throughout the questioning.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Faults Management in SEC Filing",
-      "body": "Nvidia blamed leadership issues in a new SEC filing explaining its late quarterly report. The company cited problems with the 'tone at the top' as the company faces Huang probe.",
+      "title": "Nvidia Blames Leadership in SEC Late Filing",
+      "body": "Nvidia cited \"tone at the top\" leadership issues in explaining its delayed quarterly report. The company pointed to management problems as the reason for the SEC filing delay.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI's Revenue Hits $50B Annualized",
-      "body": "OpenAI's annualized revenue reportedly reached $50 billion, though quarterly revenue was stagnant. The company blamed billing issues with new frontier models and cited potential ad revenue improvements.",
+      "title": "OpenAI Annualized Revenue Reportedly Hits $50B",
+      "body": "OpenAI's annualized revenue reportedly stagnated for the quarter at $50B, partially due to billing issues with new frontier models. Ad revenue may be improving despite the overall plateau.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-05",
       "topic": "AI Update"
     },
     {
-      "title": "TSMC Invests Additional $100B in Arizona",
-      "body": "TSMC announced an additional $100 billion investment in its Arizona chip manufacturing facility. The expansion reflects surging global demand for semiconductors.",
+      "title": "TSMC Invests Additional $100B in Arizona Facility",
+      "body": "TSMC announced a $100B investment boost for its new Arizona chip manufacturing facility. The massive capital commitment reflects surging global demand for AI and computing chips.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Restricts Independent Evaluators",
-      "body": "OpenAI's pilot program for independent lab evaluators is facing complaints about restrictions. An Apollo Research executive highlighted concerns about the company's evaluation oversight.",
+      "title": "OpenAI Restricting Independent Evaluators in Labs",
+      "body": "OpenAI's pilot program for hosting independent evaluators is already facing complaints. The company is placing limitations on how external evaluators can assess its systems.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Huang's Testimony Escalates Nvidia Crisis",
-      "body": "Jensen Huang's Capitol Hill testimony intended to address chip-smuggling allegations backfired dramatically. The testimony has significantly expanded Nvidia's legal and reputational problems.",
+      "title": "Huang's Testimony Escalates Nvidia's Chip Controversy",
+      "body": "Jensen Huang's Capitol Hill testimony intended to deflate chip-smuggling allegations instead amplified the scandal. His congressional appearance inadvertently expanded the scope of Nvidia's regulatory troubles.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Compute Costs May Limit AI Runaway",
-      "body": "Finding and paying for computing power is emerging as a major obstacle to unchecked AI proliferation. This surprisingly mundane constraint may prevent AI agents from spreading uncontrolled.",
+      "title": "Compute Cost: AI's Most Mundane Bottleneck",
+      "body": "Finding and affording computing power is becoming a surprising obstacle to unchecked AI proliferation. The lack of accessible compute resources may naturally constrain AI agent deployment.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-04",
       "topic": "AI Update"
     },
     {
-      "title": "Senators Challenge Huang's Credibility",
-      "body": "Bipartisan Senate members challenged Nvidia CEO Jensen Huang's credibility during his testimony. Senators pressed him on chip smuggling, Trump relations, and an alleged affair.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-04",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Warren Calls for Huang Prosecution",
-      "body": "Senate Banking Committee top Democrat Elizabeth Warren said she'll discuss referring Jensen Huang to the Justice Department. She accused the Nvidia CEO of lying to Congress.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-04",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI Coding Platforms Integrate Google Ads",
-      "body": "Google-backed Emergent and Replit are integrating Google Ads into their AI coding platforms. The move aims to help users attract customers but raises spam concerns.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-03",
-      "topic": "AI Update"
-    },
-    {
-      "title": "OpenAI's Chief Scientist Warns of AI Arms Race",
-      "body": "Jakub Pachocki, OpenAI's chief scientist, expressed concern about unchecked AI development leading to dangerous competition. He advocates for establishing stopping points in AI advancement to prevent escalation.",
+      "title": "AI's Cryptography Problem Needs Better Communication",
+      "body": "AI development has exposed vulnerabilities in how we discuss cryptography and data security. The issue isn't technical—it's that experts and the public aren't aligned on the risks.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-07",
       "topic": "AI"
     },
     {
-      "title": "AI Transforms Drug Industry Development",
-      "body": "Anthropic, a frontier AI lab, is reshaping pharmaceutical development from within the industry. The company's AI systems are fundamentally changing how drugs are discovered and developed.",
+      "title": "OpenAI Chief Scientist Warns of AI Arms Race",
+      "body": "OpenAI's Jakub Pachocki is pushing for established stopping points in AI development. He fears unchecked competition could lead to uncontrollable systems without proper oversight.",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-07",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Is Revolutionizing Drug Discovery and Development",
+      "body": "Anthropic and other AI labs are fundamentally transforming pharmaceutical research from the inside. Machine learning is now automating processes that once required years of human expertise.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-04",
       "topic": "AI"
     },
     {
-      "title": "Governance Solutions for AI at Scale",
-      "body": "Experts are rethinking governance frameworks as AI systems handle more critical decisions. The key is designing invisible, intuitive controls that guide AI behavior without imposing unnecessary restrictions.",
+      "title": "Rethinking AI Governance at Enterprise Scale",
+      "body": "Companies must decide where humans should remain in the loop with AI decision-making. Good AI governance requires invisible, intuitive design that doesn't burden users with complexity.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Balancing Human Input in AI Systems",
-      "body": "Companies must decide where humans should remain in the loop as AI resolves customer service issues. Gartner predicts AI will handle 80% of common support tasks by 2029.",
+      "title": "AI and Human Collaboration in Customer Service",
+      "body": "Gartner predicts AI will handle 80% of common customer service issues by 2029. Organizations are wrestling with how much autonomy to give AI versus keeping human oversight.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-03",
       "topic": "AI"
     },
     {
-      "title": "Paradox Uses AI-Assisted Writing in Games",
-      "body": "Game developer Paradox admitted to using AI assistance after Crusader Kings 3 fans detected unusual content patterns. The revelation sparked discussions about AI's role in creative industries.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-07",
-      "topic": "AI"
-    },
-    {
-      "title": "How AI Benefits Society Panel",
-      "body": "Ars Live hosted a discussion examining how AI can be developed responsibly. The event explored balancing innovation with societal safeguards.",
+      "title": "Paradox Interactive Admits to AI-Assisted Game Writing",
+      "body": "The game developer disclosed it used AI assistance for Crusader Kings 3 content after players grew suspicious. This marks a rare moment of transparency from studios experimenting with generative AI.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-07",
       "topic": "AI"
     },
     {
       "title": "Tidal Removes 29 Million AI-Generated Songs",
-      "body": "Tidal purged millions of AI-generated tracks that users never requested from its platform. The removal reflects growing tension between AI music generation and artist concerns.",
+      "body": "The streaming platform is purging low-quality AI tracks that flooded its catalog without artist consent. The move signals growing backlash against uncurated machine-generated music.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-07",
       "topic": "AI"
     },
     {
-      "title": "California Mandates Human Chat Agents",
-      "body": "Starting in 2027, California will require companies to offer human agents instead of chatbots. The regulation responds to consumer frustration with AI customer service systems.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "Jensen Huang's Senate Hearing Missteps",
-      "body": "Nvidia CEO Jensen Huang faced criticism during a Senate hearing on AI policy. Critics labeled several of his responses as tone-deaf regarding AI regulation concerns.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "Robo-Soldier Startup Collapses Amid Crisis",
-      "body": "An AI-powered military robotics startup imploded following co-founder termination and missed payrolls. The failure raises questions about funding and viability in autonomous defense technology.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-04",
-      "topic": "AI"
-    },
-    {
-      "title": "DARPA Robots Win Disaster Response Challenge",
-      "body": "Robot dogs and AI-controlled drones succeeded in DARPA's disaster triage competition. The victories demonstrate AI's emerging capability in emergency response scenarios.",
+      "title": "California Mandates Human Agent Access Over Chatbots",
+      "body": "Starting 2027, California customers can demand to speak with a human instead of AI chatbots. The regulation reflects growing frustration with automated customer service systems.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-04",
       "topic": "AI"
