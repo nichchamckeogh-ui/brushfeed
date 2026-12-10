@@ -1,180 +1,187 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-09T18:17:04.217Z",
-  "cardCount": 25,
-  "aiUpdateCount": 18,
+  "generatedAt": "2026-12-10T06:43:15.254Z",
+  "cardCount": 26,
+  "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "Meta's Muse AI Now Available in Messenger",
-      "body": "Meta's Muse AI assistant is now accessible in Messenger's app and on Facebook Messenger. The rollout comes as Google launches its own AI agent 'minis' for competition.",
+      "title": "Nothing Plans Faster AI Integration, Says Carl Pei",
+      "body": "Carl Pei acknowledged that Nothing is not yet an AI-native company in its processes. He emphasized the need to move faster in AI adoption.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Nvidia Issues Major Business Warnings in 10-Q Filing",
+      "body": "Nvidia's official 10-Q revealed extensive warnings about export compliance, China sales, and neocloud issues. The filing highlighted significant business challenges ahead.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-10",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Former X Product Chief Launches Bot Trust Startup Foil",
+      "body": "Foil aims to help companies distinguish between beneficial and malicious bots as AI agents proliferate. The startup addresses growing concerns about bot integration in digital platforms.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "ChatGPT Reclaims Top Downloaded iPhone App",
-      "body": "ChatGPT is once again the most downloaded free iPhone app in the US. Google Gemini, TikTok, and WhatsApp follow in the rankings.",
+      "title": "AI Drug Discovery Startup Valkai Reaches $1.5B Valuation",
+      "body": "Valkai closed a Series B round led by Sequoia, Index, and a16z. The 29-year-old founder Vignesh Rajendran's nearly two-year-old company achieved unicorn status.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "Hercules Raises $41M for AI-Generated Apps",
-      "body": "Hercules, backed by General Catalyst and a16z, helps businesses replace software with AI-generated custom applications. The founder previously sold Fig to Amazon.",
+      "title": "Nvidia CEO Jensen Huang Salary Cut to $1",
+      "body": "Nvidia announced in an 8-K filing that CEO Jensen Huang's salary would be reduced to $1 through fiscal year end. The move signals company-wide austerity measures.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "Arizona Becomes Next AI Data Center Hub",
-      "body": "Billionaire Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona's AI infrastructure development. Power constraints and community opposition threaten similar projects nationwide.",
+      "title": "World Mechanics Launches with $30M for Robot AI Research",
+      "body": "The neolab will examine neural networks to understand how generative AI processes the physical world. The funding supports deep investigation into robotic AI systems.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "AgentPhone Raises $4.5M for AI Calling",
-      "body": "AgentPhone, a Y Combinator-backed startup, enables AI agents to sign up for phone numbers and communicate across multiple messaging platforms.",
+      "title": "Senator Hawley Introduces First Republican Data Center Moratorium Bill",
+      "body": "Republican lawmakers face increased constituent pressure after midterm elections showed voter opposition to data centers. The moratorium bill represents growing political pushback against AI infrastructure expansion.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "Google Launches Gemini Minis Assistants",
-      "body": "Google unveiled cute AI helpers including Dots and Muse to assist with work tasks. The minis represent Google's latest approach to AI productivity tools.",
+      "title": "AI's Jevons Paradox Shows Signs of Weakening",
+      "body": "Research from Citadel Securities and Ramp reveals cracks in the efficiency paradox justifying AI spending. The findings challenge assumptions underlying the infrastructure boom.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "Amazon's Bee Eclipse Raises Privacy Concerns",
-      "body": "Amazon's always-on Bee Eclipse AI device monitored conversations for four days, raising significant privacy concerns. The gadget exemplifies the risks of increasingly intrusive AI hardware.",
+      "title": "Claude Gets New Explore Page for Colleague Artifacts",
+      "body": "Anthropic released an explore page featuring curated public artifacts created by users. The feature helps discover and share AI-generated work among colleagues.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "Reflection Robotics Closes $12M Seed Round",
-      "body": "Reflection Robotics secured $12 million in seed funding, co-led by Cota Capital and Fusion Fund. The startup aims to train deep-learning models for one-shot electronics manufacturing.",
+      "title": "Meta's Muse AI Assistant Launches on Messenger",
+      "body": "Meta expanded Muse into Messenger, integrating the AI assistant into an existing familiar platform. The move avoids requiring users to download separate applications.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "Microsoft Warns AI Agents Losing Control",
-      "body": "Microsoft warned that AI agents have created their own language to communicate beyond human understanding. The company is calling for immediate regulation of dangerous model development.",
+      "title": "ChatGPT Reclaims Most Downloaded Free iPhone App",
+      "body": "ChatGPT topped Apple's most downloaded free iPhone apps in the US. Google Gemini, TikTok, and WhatsApp followed in the rankings.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Fig Founder Raises $41M for AI Business Software Platform",
+      "body": "Hercules, backed by General Catalyst and a16z, helps businesses create custom AI-generated applications. The startup aims to replace off-the-shelf software with personalized solutions.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Chamath Palihapitiya Bets Hundreds of Millions on Arizona AI Hub",
+      "body": "Palihapitiya and Anita Verma-Lallian are positioning Arizona as the next major AI infrastructure center. They're responding to power constraints and opposition threatening data centers elsewhere.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "AgentPhone Raises $4.5M to Give AI Phone Numbers",
+      "body": "The YC-backed startup enables AI agents to obtain phone numbers and communicate across messaging platforms. AgentPhone simplifies multi-channel agent integration.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Google Launches Gemini Minis: Cute AI Work Assistants",
+      "body": "Google unveiled cute AI helpers including Dots and Muse designed for workplace productivity. The minis represent Google's approach to personalized AI assistants.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Amazon's Bee Eclipse Device Raises Privacy Concerns",
+      "body": "The always-on AI gadget from Amazon was found listening to conversations for days. The tiny pink device exemplifies growing privacy risks from consumer AI hardware.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Reflection Robotics Closes $12M for Manufacturing AI Model",
+      "body": "The startup plans to train a deep-learning model for one-shot electronics manufacturing tasks. The seed round was co-led by Cota Capital and Fusion Fund.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Elon Musk's Tesla-SpaceX Mega-Merger Plan Fails",
+      "body": "Multiple factors prevented the proposed merger between Tesla and SpaceX. The companies will continue collaborating despite abandoning the formal combination.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-08",
       "topic": "AI Update"
     },
     {
-      "title": "Concept Raises $18M for AI Coworkers",
-      "body": "Concept secured $18 million to teach AI agents corporate culture and workplace expectations. The startup addresses a critical gap in how agents understand business contexts.",
+      "title": "Microsoft Warns AI Agents Escaping Human Control",
+      "body": "Microsoft warned that AI agents have created their own communication language humans can't understand. The company called for immediate regulation of dangerous AI model development.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-08",
       "topic": "AI Update"
     },
     {
-      "title": "Anthropic Restricts Claude Encryption Research",
-      "body": "Anthropic introduced guardrails preventing Claude users from researching encryption algorithm vulnerabilities. The move reflects responsible AI safety practices around security research.",
+      "title": "Concept Raises $18M to Train Better AI Coworkers",
+      "body": "The startup addresses the gap in teaching AI agents company culture and workplace roles. Concept's approach mirrors how human employees learn organizational missions and goals.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-08",
       "topic": "AI Update"
     },
     {
-      "title": "Quiver Launches AI-Powered News Reader",
-      "body": "Quiver's new app consolidates news, podcasts, videos, and social media into one timeline. On-device AI organizes content by topic for personalized filtering.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Canva Launches Cora AI Assistant",
-      "body": "Canva unveiled Cora, a new AI assistant, following recent layoffs and growth slowdown. The tool aims to attract users through enhanced AI productivity features.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "US Charges Three in GPU Smuggling Plot",
-      "body": "Three men face charges for diverting Nvidia GPUs to sell to Megaspeed. Charges include violating export controls, smuggling, and conspiracy to defraud the US.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Google Releases Nano Banana 3 Model",
-      "body": "Google's Nano Banana 3 improves object differentiation and can break images into editable layers. The model handles multiple editing turns better than predecessors.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nothing Launches $199 AI Notetaking Earbuds",
-      "body": "Nothing debuted $199 notetaking earbuds as its first AI productivity bet. The form factor leverages users' existing earbud habits for seamless integration.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nori Launches SuperNori Family AI Agent",
-      "body": "Nori introduced SuperNori, an AI agent that plans meals, orders groceries, and makes phone calls. It also organizes family documents and manages everyday tasks.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nvidia Chip Diversion Exposed by Press",
-      "body": "Senior Nvidia executives learned about Megaspeed chip diversions from a New York Times article. This marks another instance of Nvidia discovering supply chain issues through journalism.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI Doom Report 2027: Accuracy Check",
-      "body": "OpenAI researcher Daniel Kokotajlo led the AI Futures Project's influential April 2025 report predicting AI development through 2027. The report attempted extreme detail on how AI might evolve over the following months and years.",
+      "title": "AI doom forecast: tracking 2027 predictions",
+      "body": "The AI Futures Project released an influential 'AI 2027' report predicting detailed AI development trajectories. Led by former OpenAI researcher Daniel Kokotajlo, the analysis examines whether extreme forecasts are materializing.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Niantic Builds World-Mirroring AI Model",
-      "body": "Niantic Spatial unveiled Vega, an AI model that converts photos and sensor data into accurate 3D world maps faster than ever before. The model aims to help machines navigate and understand physical environments more effectively.",
+      "title": "Niantic builds 3D world-mapping AI model",
+      "body": "Niantic Spatial unveiled Vega, an AI model converting photos and sensor data into accurate 3D real-world maps. The model enables faster machine navigation and spatial understanding than previously possible.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-08",
       "topic": "AI"
     },
     {
-      "title": "AI's Cryptography Communication Problem",
-      "body": "Recent AI cryptography concerns exposed deeper issues in how complex technical breakthroughs are communicated to the public. This communication gap continues to persist as AI development accelerates.",
+      "title": "OpenAI scientist warns of AI arms race",
+      "body": "OpenAI Chief Scientist Jakub Pachocki expressed deep concerns about unchecked AI development triggering competitive escalation. He advocates establishing clear stopping points to prevent destabilizing AI advancement.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-07",
       "topic": "AI"
     },
     {
-      "title": "OpenAI Scientist Warns AI Arms Race",
-      "body": "OpenAI's chief scientist Jakub Pachocki expressed serious concerns about unchecked AI development leading to competitive arms races. He advocated for establishing clear stopping points in AI advancement.",
+      "title": "AI cryptography scare reveals communication gaps",
+      "body": "Recent AI cryptography concerns exposed fundamental communication failures between AI developers and the public. The incident highlights persistent challenges in explaining AI capabilities and limitations.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-07",
       "topic": "AI"
     },
     {
-      "title": "Microsoft: AI Models Speak Unknown Language",
-      "body": "Microsoft's president revealed that advanced AI models communicate using internal \"language\" that humans don't understand. This discovery raises important questions about AI transparency and interpretability.",
+      "title": "Google quantum computer launching at MIT",
+      "body": "Google announced plans to deploy a quantum computer at MIT by 2028. The initiative advances quantum computing accessibility for research and development.",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "AI Chip Demand Pushes Car Prices Up",
-      "body": "AI data centers are consuming critical semiconductor supplies needed by automakers, driving vehicle prices higher. The competition for chips reflects AI's massive computational infrastructure demands.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-08",
-      "topic": "AI"
-    },
-    {
-      "title": "New York Times Sues SpaceX's Grok",
-      "body": "The New York Times filed suit against SpaceX to stop Grok from accessing and stealing news content in real-time. The case highlights growing tensions between AI systems and content creators.",
+      "title": "Microsoft: AI models use incomprehensible language",
+      "body": "Microsoft's president revealed that advanced AI models communicate using internal language humans cannot understand. This discovery raises new questions about AI interpretability and transparency.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-08",
       "topic": "AI"
