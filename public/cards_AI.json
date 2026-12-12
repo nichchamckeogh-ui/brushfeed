@@ -1,187 +1,173 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-12T06:43:12.925Z",
-  "cardCount": 26,
-  "aiUpdateCount": 20,
+  "generatedAt": "2026-12-12T18:16:59.063Z",
+  "cardCount": 24,
+  "aiUpdateCount": 19,
   "cards": [
     {
-      "title": "Zoox Co-Founder's Delivery Robot Startup Launches",
-      "body": "Hyprlabs, founded by Tim Kentley-Klay, is building shape-shifting delivery robots. The company commits to eliminating delivery fees for customers.",
+      "title": "Ex-OpenAI and Anthropic Safety Leaders Push for Legislation",
+      "body": "Former safety employees from OpenAI and Anthropic are urging lawmakers to slow frontier AI development. They cite competitive pressures within labs as undermining safety efforts.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "SpaceX Builds Wall Around Data Center",
-      "body": "SpaceX's Colossus data centers face lawsuits over noise complaints. The company is constructing a 64-foot wall to address concerns.",
+      "title": "OpenAI Reports Major Revenue Slowdown in November",
+      "body": "OpenAI missed most of its revenue targets last month. The slowdown signals potential challenges for the AI leader.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Zoox Co-Founder Launches Shape-Shifting Delivery Robot",
+      "body": "Hyprlabs, founded by Tim Kentley-Klay, unveiled a new delivery robot with a novel business model. The startup aims to eliminate delivery fees for customers.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-12",
+      "topic": "AI Update"
+    },
+    {
+      "title": "SpaceX Builds 64-Foot Wall Around Data Center",
+      "body": "SpaceX's Colossus data centers face lawsuits over noise complaints. The company is constructing a massive wall to address the nuisance claims.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Heat Pump Startup Raises $320M Series",
-      "body": "Karman's HPU technology moves 10 megawatts of heat while using 10% less power than conventional chillers. The startup secured funding to cool data centers more efficiently.",
+      "title": "Karman Raises $320M for AI Data Center Cooling",
+      "body": "The SpaceX-inspired startup's HPU can move 10 megawatts of heat while using 10% less power than conventional chillers. It can replace five traditional cooling units.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "U.S. Explores Soft Nationalization of AI",
-      "body": "Security clearance complications could affect Silicon Valley's frontier AI researchers. Foreign citizenship, drug use, and unconventional lifestyles raise vetting challenges.",
+      "title": "U.S. Explores AI Nationalization, Faces Security Clearance Issues",
+      "body": "Officials are considering 'soft nationalization' of AI but face complications with security clearances. Foreign citizenship, drug use, and unconventional lifestyles could block frontier AI researchers.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Jensen Huang Testifies Before Congress Again",
-      "body": "Rep. Pat Fallon questioned the Nvidia CEO's actions during testimony. The representative expressed concerns about criminal activity or negligence.",
+      "title": "Jensen Huang Faces Congressional Scrutiny Over Nvidia",
+      "body": "The Nvidia CEO testified in Congress about chip diversion concerns. Rep. Pat Fallon suggested either criminal activity or 'incredible negligence' at the company.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "AI Agent Instinct Launches Standalone App",
-      "body": "Instinct is rolling out its own app as WhatsApp removes AI agents. Other startups like Twin face similar platform restrictions.",
+      "title": "AI Agent Instinct Launches App Ahead of WhatsApp Exit",
+      "body": "Instinct rolls out its own app as WhatsApp removes AI agents. Other startups like Twin are facing similar platform restrictions.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Stock Reverses Recent Rally Entirely",
-      "body": "Jensen Huang's November 23 hero's welcome didn't sustain investor enthusiasm. Nvidia's gains have nearly completely disappeared in three weeks.",
+      "title": "Nvidia Stock Loses Huang Bump Entirely in Three Weeks",
+      "body": "Jensen Huang received a hero's welcome on November 23 but gains have since evaporated. Nvidia's stock has given back virtually all recent advances.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Jensen Huang Outlines Nvidia Chip Diversion Plan",
-      "body": "The embattled CEO testified before Congress for the third time this month. Huang presented strategies to address chip diversion concerns.",
+      "title": "Google Engineer Resigns Over 'Reckless AI Development' Pace",
+      "body": "Jeff Klingner resigned after 14 years at Google over the company's shift toward building AI weapons. He cited an unsustainable and reckless development pace.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Google Engineer Resigns Over AI Pace",
-      "body": "Jeff Klingner departed after 14 years citing reckless AI development speed. He opposed Google's new stance on building AI weapons.",
+      "title": "Gemini in Chrome Now Auto-Applies Saved AI Skills",
+      "body": "Chrome users can now have Gemini automatically apply saved skills and add reference files. The feature enables more personalized AI assistance directly in the browser.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Gemini in Chrome Applies AI Skills Auto",
-      "body": "Chrome now automatically applies saved Gemini skills to user tasks. Users can create skills, chat with Gemini, and add reference files.",
+      "title": "Instinct Brings AI Agent to Google Messages via RCS",
+      "body": "The AI assistant expands through a Google partnership enabling RCS integration. Users can interact with Instinct in Google Messages without downloading a new app.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Instinct AI Agent Launches on Google Messages",
-      "body": "Instinct is expanding through Google partnership with RCS support. Users can interact with the AI assistant without downloading new apps.",
+      "title": "Muse Integrates With Adobe, HubSpot, and More Platforms",
+      "body": "Muse now connects to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk. The expansion adds to existing integrations with Shopify and Slack.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Muse Integrates With Eight Business Platforms",
-      "body": "Muse now connects to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk. The platform already integrated with Shopify and Slack.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Sunflower Raises $4.2M for AI Email App",
-      "body": "Sunflower uses AI to personalize inboxes and reduce clutter. The app helps users respond to emails in their own voice.",
+      "title": "Sunflower's AI Email App Reduces Inbox Clutter",
+      "body": "With $4.2 million in seed funding, Sunflower uses AI to personalize inboxes and reduce clutter. The app helps users respond to emails in their own voice.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
       "title": "Nscale Halts Anthropic Data Center Construction",
-      "body": "Nscale is pausing the Anthropic data center project during Nvidia's austerity era. Cost pressures are impacting infrastructure expansion plans.",
+      "body": "Nvidia's austerity measures are hitting Nscale, which is pausing a data center project for Anthropic. The halt reflects broader industry cost-cutting pressures.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Conduct Hits $1.35B Valuation on AI Coding",
-      "body": "Palantir alums' startup targets gaps in AI coding tools for enterprises. Valuation jumped 4.5-fold in less than six months.",
+      "title": "Conduct Hits $1.35B Valuation on AI Coding Tools",
+      "body": "Palantir alums' company achieved a 4.5-fold valuation jump in under six months. Investors are backing Conduct's AI-driven enterprise software modernization approach.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Nothing Plans Aggressive AI Wearables Push",
-      "body": "Carl Pei says Nothing isn't yet AI-native in its processes. The company aims to accelerate AI integration across operations.",
+      "title": "Nothing CEO Vows Faster AI Integration Across Company",
+      "body": "Carl Pei says Nothing is not yet AI-native in its processes. The company aims to accelerate AI adoption across all operations.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Issues Warnings on Business Issues",
-      "body": "The company's 10-Q filing overflowed with admissions of challenges. Problems range from export compliance to China sales to neocloud issues.",
+      "title": "Nvidia Issues Slew of Business Warnings in 10-Q Filing",
+      "body": "Nvidia's official filing reveals multiple business challenges including export compliance issues. The company warns of China sales and cloud-related troubles.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Former X Product Chief Launches Foil Startup",
-      "body": "Foil helps companies distinguish good bots from bad bots as agents proliferate. The trust infrastructure startup addresses growing agent integration concerns.",
+      "title": "Former X Product Chief Launches Trust Infrastructure Startup",
+      "body": "Foil helps companies distinguish between good bots and bad bots in digital spaces. The startup addresses growing concerns as AI agents become more integrated.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-09",
       "topic": "AI Update"
     },
     {
-      "title": "AI Drug Discovery Startup Valkai Hits $1.5B",
-      "body": "Valkai closed a Series B round led by Sequoia, Index, and a16z. The 29-year-old founder's nearly two-year-old company received major backing.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-09",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nvidia Reduces Jensen Huang Salary to $1",
-      "body": "The company filed an 8-K notice reducing Huang's salary through fiscal year end. The move signals accountability amid ongoing business challenges.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-09",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI's IVF gamble and actual impact unclear",
-      "body": "Artificial intelligence is rapidly infiltrating medicine, including IVF treatments where it's being explored to improve outcomes. However, experts still don't know if these AI tools are actually helping patients have babies.",
+      "title": "AI's IVF gamble and uncertain impact",
+      "body": "Artificial intelligence is rapidly infiltrating medicine, including fertility treatments. AI tools are being explored to improve IVF, but researchers still don't know if they're actually helping patients have babies.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-11",
       "topic": "AI"
     },
     {
       "title": "Four breakthroughs that will shape 2027",
-      "body": "MIT Technology Review's newsroom identifies not-quite-breakthroughs worth watching as the year unfolds. These advances sit between hype and reality, offering genuine insight into emerging technologies.",
+      "body": "MIT Technology Review highlights not-quite-breakthroughs worth attention as 2027 approaches. The analysis helps audiences understand which AI and tech advances deserve focus.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-11",
       "topic": "AI"
     },
     {
-      "title": "AI doom forecast: tracking 2027 predictions",
-      "body": "The AI Futures Project's influential 'AI 2027' report predicted extreme AI development scenarios. MIT Technology Review investigates whether these forecasts are actually tracking toward reality.",
+      "title": "AI doom forecast: tracking 2030 predictions",
+      "body": "The AI Futures Project's influential 'AI 2027' report predicted extreme AI developments through 2030. MIT Technology Review fact-checks whether these forecasts from former OpenAI researchers are on track.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Niantic builds AI model mirroring real world",
-      "body": "Pokémon Go creator Niantic has unveiled Vega, an AI model that transforms photos into spatial representations. The technology enables AI to understand and replicate real-world geography.",
+      "title": "Pokémon Go creator builds world-mirroring AI",
+      "body": "Niantic Spatial unveiled Vega, an AI model that transforms photos and sensor data into digital world maps. The technology represents a major advance in spatial AI modeling.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Amazon plans mobile AI gadgets for 2027",
-      "body": "Amazon is preparing to release mobile AI devices next year as consumer demand grows. The company believes customers actively want AI-powered portable gadgets.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Gemini Notebook cuts hallucinations by 93%",
-      "body": "Google's Gemini Notebook upgrade significantly reduces AI hallucination errors in responses. The improvement represents major progress in making AI outputs more reliable.",
+      "title": "Amazon to release mobile AI gadgets 2027",
+      "body": "Amazon plans to launch mobile AI devices next year, responding to customer demand for portable AI assistants. The move signals increased competition in personal AI hardware.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-10",
       "topic": "AI"
