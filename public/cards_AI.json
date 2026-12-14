@@ -1,182 +1,161 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-14T06:43:12.454Z",
-  "cardCount": 25,
-  "aiUpdateCount": 19,
+  "generatedAt": "2026-12-14T18:17:01.157Z",
+  "cardCount": 22,
+  "aiUpdateCount": 17,
   "cards": [
     {
-      "title": "Apple Plans iPhone Anniversary Blitz in 2027",
-      "body": "Apple will celebrate the iPhone's 20-year milestone with multiple product launches including smart glasses and new iPhone models. The tech giant is preparing a major hardware refresh for 2027.",
+      "title": "Google's Gemini Agent Expands to Four Markets",
+      "body": "Google is rolling out its new Gemini agent to users in the U.S., Canada, Australia, and South Korea. The agent competes directly with rivals like Muse and Instinct in the AI assistant space.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-14",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Apple Eyes Major Product Push in 2027",
+      "body": "Apple is reportedly planning smart glasses and multiple new iPhone models to celebrate the 20-year anniversary of the iPhone. The tech giant is preparing a significant product barrage for the coming year.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-13",
       "topic": "AI Update"
     },
     {
       "title": "Claude Users Prioritize AI Safety Above All",
-      "body": "Anthropic surveyed nearly 500,000 Claude users about their biggest concerns and requests. AI safety emerged as the top priority among the user base.",
+      "body": "Anthropic surveyed nearly 500,000 Claude and Claude Code users about their experiences and needs. AI safety emerged as the top request from users.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-13",
       "topic": "AI Update"
     },
     {
-      "title": "Video Games Could Defend Against AI Cyberattacks",
-      "body": "Researchers discovered that games like Tetris can help combat AI-powered cyberattacks. The finding offers a novel tool for defending against emerging security threats.",
+      "title": "Video Games Could Combat AI Cyberattacks",
+      "body": "Researchers discovered that video games like Tetris can help hinder AI-powered cyberattacks. The finding offers a novel tool to combat this emerging threat.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-13",
       "topic": "AI Update"
     },
     {
       "title": "Google Pauses Work With Data Labeling Startup",
-      "body": "Google has reportedly paused its partnership with data labeling startup Mercor. The move comes amid unrelated accusations about the company's business operations in China.",
+      "body": "Google may have suspended its partnership with data labeling startup Mercor. The pause is reportedly unrelated to accusations about Mercor's business operations in China.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI, Anthropic Safety Insiders Push for Legislation",
-      "body": "Former safety employees from OpenAI and Anthropic are lobbying lawmakers to slow frontier AI development. They cite competitive pressures that have undermined safety efforts at both labs.",
+      "title": "Ex-AI Safety Leaders Push Lawmakers for Regulation",
+      "body": "Former OpenAI and Anthropic safety insiders are urging lawmakers to slow frontier AI development. They cite competitive pressures inside labs as undermining safety efforts.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Reports Major Revenue Slowdown",
-      "body": "OpenAI missed most of its revenue targets in November, signaling significant business challenges. The company's growth trajectory appears to be slowing considerably.",
+      "title": "OpenAI Reports Major Revenue Target Miss",
+      "body": "OpenAI reportedly missed most of its revenue targets during November. The slowdown marks a significant departure from the company's growth trajectory.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "Shape-Shifting Delivery Robot Startup Launches",
-      "body": "Tim Kentley-Klay's Hyprlabs is developing a transformable delivery robot with an innovative business model. The company aims to eliminate delivery fees for customers entirely.",
+      "title": "Zoox Co-Founder Launches Shape-Shifting Robot",
+      "body": "Tim Kentley-Klay's new startup Hyprlabs is developing a shape-shifting delivery robot. The company aims to eliminate delivery fees for customers through its business model.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "SpaceX Builds 64-Foot Wall Around Data Center",
-      "body": "SpaceX's Colossus data centers have faced noise nuisance lawsuits and community complaints. The company is constructing a massive wall in an attempt to mitigate the issues.",
+      "title": "Karman Raises $320M for Data Center Cooling",
+      "body": "SpaceX-inspired startup Karman secured $320 million to scale its heat pump technology for data centers. The HPU can move 10 megawatts of heat while using 10% less power than conventional chillers.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Heat Pump Startup Raises $320M for Data Centers",
-      "body": "Karman's new HPU technology can move 10 megawatts of heat while using 10% less power than conventional chillers. The company raised $320 million to scale the energy-efficient cooling solution.",
+      "title": "Security Clearances Threaten AI Researcher Vetting",
+      "body": "U.S. officials exploring 'soft nationalization' of AI face complications with security clearances for frontier researchers. Foreign citizenship, drug use, and unconventional lifestyles could block access to sensitive programs.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Security Clearances Could Complicate AI Nationalization",
-      "body": "U.S. officials exploring 'soft nationalization' of AI face complications from security clearance requirements. Issues like foreign citizenship and unconventional lifestyles could block access for key Silicon Valley researchers.",
+      "title": "Jensen Huang Faces Congressional Scrutiny Again",
+      "body": "Nvidia CEO Jensen Huang testified in Congress for the third time this month regarding chip diversion concerns. Rep. Pat Fallon expressed deep concern about the situation.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Jensen Huang Testifies Before Congress Again",
-      "body": "Nvidia's CEO faced sharp criticism from lawmakers during his third congressional testimony this month. Rep. Pat Fallon questioned whether the company's actions constituted criminal activity or negligence.",
+      "title": "AI Agents Pushed Off WhatsApp Platform",
+      "body": "Instinct is launching its own app as WhatsApp removes AI agents from its platform. Other startups like Twin are also being removed from the messaging service.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "AI Agent Instinct Launches Own App Platform",
-      "body": "Instinct is rolling out its own app as WhatsApp removes AI agents from its platform. Other startups like Twin are also being pushed off the messaging service.",
+      "title": "Nvidia Stock Erases Post-Congress Rally Gains",
+      "body": "Nvidia's stock has surrendered virtually all gains from Jensen Huang's initial congressional appearance on November 23. The decline signals investor concerns about regulatory pressures.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Stock Loses All Huang Rally Gains",
-      "body": "Nvidia's shares have surrendered virtually all gains from Jensen Huang's November 23 congressional appearance. The stock decline reflects mounting scrutiny on the company's practices.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Outlines Nvidia Chip Diversion Plan",
-      "body": "The embattled Nvidia CEO presented a strategy to prevent chip diversion during his third congressional testimony. The proposal aims to address ongoing export control concerns.",
+      "title": "Google Engineer Exits Over AI Weapons Development",
+      "body": "After 14 years at Google, engineer Jeff Klingner publicly resigned over the company's shift on AI weapons and its 'reckless pace of AI development.' His departure highlights internal friction on AI ethics.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Google Engineer Resigns Over Reckless AI Pace",
-      "body": "Jeff Klingner, a 14-year Google veteran, publicly resigned over the company's 'reckless pace of AI development.' He cited Google's departure from its stance against building AI weapons.",
+      "title": "Gemini in Chrome Automates AI Skill Application",
+      "body": "Google's Gemini in Chrome now automatically applies saved AI skills and creates new ones through chat. Users can add reference files alongside instructions for enhanced functionality.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Gemini in Chrome Automates Saved AI Skills",
-      "body": "Chrome users can now have Gemini automatically apply saved AI skills and create new ones through chat. The update enables reference files alongside custom instructions.",
+      "title": "Instinct AI Integrates With Google Messages RCS",
+      "body": "Instinct is expanding to Google Messages with RCS support through a new partnership. Users can interact with the AI assistant without downloading a separate app.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Instinct AI Agent Arrives in Google Messages",
-      "body": "The Instinct AI assistant is now available via Google Messages through RCS support. The integration requires no new app download, expanding accessibility.",
+      "title": "Muse Integrates With Eight Major Business Platforms",
+      "body": "Muse now connects to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk. The AI agent already integrated with dozens of popular apps like Shopify and Slack.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-10",
       "topic": "AI Update"
     },
     {
-      "title": "Muse Integrates With Adobe, HubSpot, More",
-      "body": "Muse now connects to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk. The expansion adds to dozens of existing business app integrations.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10",
-      "topic": "AI Update"
+      "title": "Doctors Getting Paid $500/Hour for AI Clones",
+      "body": "Drug companies are paying doctors to create AI clones of themselves for market research instead of conducting expensive interviews. Startups bet this cheaper, faster approach will help them understand prescription patterns without direct doctor engagement.",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-14",
+      "topic": "AI"
     },
     {
-      "title": "Sunflower AI Email App Reduces Inbox Clutter",
-      "body": "Sunflower raised $4.2 million in seed funding to personalize inboxes and reduce email clutter using AI. The app helps users respond to emails in their own voice.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-10",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI's IVF gamble and uncertain impact",
-      "body": "Artificial intelligence is rapidly infiltrating medicine, including IVF treatments where it might help people have babies. However, we don't yet know if these AI tools are actually improving outcomes.",
+      "title": "AI Is Infiltrating IVF. Results Unclear.",
+      "body": "Artificial intelligence tools are rapidly entering medical practice, including IVF fertility treatments. However, doctors and scientists still don't have clear evidence that AI actually improves outcomes in this sensitive area.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-11",
       "topic": "AI"
     },
     {
-      "title": "Four not-quite-breakthroughs shaping 2027",
-      "body": "MIT Technology Review explores advances that fall just short of breakthrough status but will still significantly influence the technology landscape in 2027.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "AI infiltrating medicine faster than expected",
-      "body": "AI tools are now transcribing doctor appointments, triaging patients, and analyzing medical scans across healthcare. These applications aim to improve patient outcomes, including potential fertility treatments.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-11",
-      "topic": "AI"
-    },
-    {
-      "title": "AI doom forecast on track for 2030",
-      "body": "A landmark report from the AI Futures Project predicted specific AI developments through 2027, with lead author Daniel Kokotajlo, a former OpenAI researcher. MIT Technology Review investigates whether these dire predictions are materializing.",
+      "title": "Landmark AI Doom Report: On Track for 2030?",
+      "body": "The AI Futures Project released an influential 2025 report predicting extreme AI developments through 2027. Researchers have now fact-checked whether those predictions are actually materializing as forecasted.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-09",
       "topic": "AI"
     },
     {
-      "title": "Niantic builds world-mirroring AI model",
-      "body": "The creator of Pokémon Go unveiled Vega, an AI model that can turn photos and sensor data into detailed digital replicas of the real world. This breakthrough in spatial AI has significant implications for mapping and AR applications.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-09",
-      "topic": "AI"
-    },
-    {
-      "title": "Amazon launching mobile AI gadgets 2027",
-      "body": "Amazon plans to release mobile AI gadgets next year, with executives claiming strong customer demand for portable AI devices.",
+      "title": "Free Gemini Agent Rolling Out Today",
+      "body": "Google is launching its free Gemini Agent to users across the Gemini app. The rollout marks expanded access to AI assistant capabilities.",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-10",
+      "publishedAt": "2026-12-14",
+      "topic": "AI"
+    },
+    {
+      "title": "AI Vultures Feast on Bankrupt Company Data",
+      "body": "AI companies are acquiring and exploiting remains of bankrupt firms, including access to employee data. The practice raises significant privacy and ethical concerns.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-14",
       "topic": "AI"
     }
   ]
