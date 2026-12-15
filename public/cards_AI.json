@@ -1,187 +1,180 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-15T06:43:16.652Z",
-  "cardCount": 26,
-  "aiUpdateCount": 19,
+  "generatedAt": "2026-12-15T18:17:03.840Z",
+  "cardCount": 25,
+  "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "Oracle Claims Full AI Funding Through 2030",
-      "body": "Oracle says it's fully funded for its AI buildout through 2030, dismissing concerns from AI skeptics. However, the company's remaining performance obligations reveal a gap between capital expenditures and actual revenue.",
+      "title": "Nvidia Pauses AI Chip Shipments to China",
+      "body": "Nvidia is pausing shipments of several AI chips to China despite being technically permitted under current U.S. export-control laws. The move signals caution in navigating geopolitical trade tensions.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
       "topic": "AI Update"
     },
     {
-      "title": "Perplexity Raises $35B in Nvidia-Backed Funding",
-      "body": "Perplexity has raised funding at a $35B valuation with participation from Nvidia. The company's pivot to enterprise AI is showing traction.",
+      "title": "Freebuff Raises $15M on Ad-Supported AI Model",
+      "body": "Y Combinator-backed Freebuff has reached 1 million users and $7.5 million annual run rate by monetizing free AI tools through ads. The startup is betting advertising can sustain accessible AI products.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15",
+      "topic": "AI Update"
+    },
+    {
+      "title": "UK CMA Forces Meta to Allow Rival AI Agents",
+      "body": "The UK's Competition and Markets Authority ordered Meta to allow other AI agents on WhatsApp after blocking Instinct. This marks a regulatory intervention in AI platform gatekeeping.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Claude Launches Custom Widgets for iOS, Android",
+      "body": "Claude now enables users to create custom widgets for iOS and Android devices without app store submission. These mini-apps run directly on devices for faster access.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Neuralwatt Claims Double Inference Without New Power",
+      "body": "Neuralwatt's software can enable data centers to handle twice the inference workload without additional power requirements. The solution addresses a critical bottleneck in AI infrastructure scaling.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Oracle Fully Funded Through 2030 for AI Build-Out",
+      "body": "Oracle announced it has sufficient capital committed through 2030 to complete its AI infrastructure investments. The company remains confident in long-term AI expansion despite performance obligations concerns.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Perplexity Raises $35B Valuation With Nvidia Backing",
+      "body": "Perplexity's enterprise AI pivot is gaining momentum with participation from Nvidia in its latest funding round. The valuation reflects strong investor confidence in the company's market positioning.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Launches Skydive Voice Control Tool",
-      "body": "OpenAI introduced Skydive, a high-speed voice-controlled computer interface powered by its models. Users can now control their computers by speaking directly to OpenAI's AI.",
+      "title": "OpenAI Launches Skydive Voice-Controlled Computer Use",
+      "body": "OpenAI's Skydive enables high-speed computer control through direct voice interaction with its models. Users can accomplish tasks hands-free by speaking commands to the system.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14",
       "topic": "AI Update"
     },
     {
-      "title": "Apple Delays Siri Recap and Live Rewind",
-      "body": "Apple announced that Siri Recap and Live Rewind won't ship with its latest software update. The company is continuing to refine Audio Intelligence features while rolling out new Siri AI tools.",
+      "title": "Apple Delays Siri Recap, Live Rewind Audio Features",
+      "body": "Apple postponed shipping Siri Recap and Live Rewind to continue refining its Audio Intelligence capabilities. The company is prioritizing new Siri AI tools across its ecosystem.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14",
       "topic": "AI Update"
     },
     {
-      "title": "Kara Raises $8.2M for Diamond Chip Cooling",
-      "body": "Startup Kara raised $8.2M to cool AI chips using lab-grown diamonds. The company targets one of the industry's most expensive bottlenecks in AI infrastructure.",
+      "title": "Kara Raises $8.2M for Diamond-Based AI Chip Cooling",
+      "body": "Kara is developing lab-grown diamond cooling solutions for AI chips, raising $8.2 million in funding. Thermal management remains one of AI infrastructure's most expensive bottlenecks.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14",
       "topic": "AI Update"
     },
     {
-      "title": "Google Debuts New Gemini Agent Globally",
-      "body": "Google made its new Gemini agent available to users in the U.S., Canada, Australia, and South Korea. The agent competes directly with similar AI tools like Muse and Instinct.",
+      "title": "Google Launches New Gemini Agent to Rival Competitors",
+      "body": "Google's new Gemini agent is now available in the U.S., Canada, Australia, and South Korea. The release positions Google to compete with emerging AI agents in the market.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-14",
       "topic": "AI Update"
     },
     {
-      "title": "Apple Planning Major 2027 Product Lineup",
-      "body": "Apple is preparing to mark the iPhone's 20-year anniversary with smart glasses and multiple new iPhone models. The company plans a significant product barrage for 2027.",
+      "title": "Apple Poised for Major 2027 Product Launch Blitz",
+      "body": "Apple plans to mark the iPhone's 20-year anniversary with numerous new products including smart glasses. The company is preparing a comprehensive refresh across its hardware lineup.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-13",
       "topic": "AI Update"
     },
     {
-      "title": "Claude Users Prioritize AI Safety Features",
-      "body": "Anthropic surveyed nearly 500,000 Claude users about AI's impact on their lives and future priorities. AI safety emerged as users' biggest request from the company.",
+      "title": "Claude Users Prioritize AI Safety Above All Features",
+      "body": "Anthropic surveyed nearly 500,000 Claude users on AI's impact and priorities, finding safety as the top request. User feedback shapes Anthropic's development roadmap priorities.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-13",
       "topic": "AI Update"
     },
     {
-      "title": "Video Games May Hinder AI Cyberattacks",
-      "body": "Researchers discovered that video games like Tetris can help combat AI-powered cyberattacks. The finding offers an unusual tool against the growing threat of AI-driven security breaches.",
+      "title": "AI-Generated Viking Content Sparks Political Concerns",
+      "body": "AI-generated Viking-inspired videos circulating online echo far-right political imagery and movements. The content highlights emerging challenges around AI-generated disinformation.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-13",
       "topic": "AI Update"
     },
     {
-      "title": "Google Pauses Work With Data-Labeling Startup",
-      "body": "Google may have paused its work with data-labeling startup Mercor. The pause is reportedly unrelated to accusations about Mercor's operations in China.",
+      "title": "Video Games Like Tetris Can Hinder AI Cyberattacks",
+      "body": "Researchers discovered that video games can help combat AI-powered cyberattacks, offering an unexpected defense tool. The finding suggests novel approaches to protecting systems from AI threats.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-13",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Google May Have Paused Mercor Data-Labeling Partnership",
+      "body": "Google potentially halted its work with data-labeling startup Mercor amid unrelated business concerns. The pause signals potential complications in Google's data annotation strategy.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI, Anthropic Safety Insiders Push Lawmakers",
-      "body": "Former safety employees from OpenAI and Anthropic are urging lawmakers to slow frontier AI development. They cite competitive pressures that have undermined safety efforts at both labs.",
+      "title": "Ex-Safety Leads Push Lawmakers to Regulate AI Labs",
+      "body": "Former OpenAI and Anthropic safety employees are urging legislation to slow frontier AI development. They argue competitive pressures inside labs have undermined safety commitments.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Misses Major Revenue Targets",
-      "body": "OpenAI reportedly missed most of its revenue targets in November. The company is experiencing a major revenue slowdown amid market pressures.",
+      "title": "OpenAI Reports Major Revenue Slowdown in November",
+      "body": "OpenAI reportedly missed most revenue targets in November, signaling a significant growth deceleration. The slowdown raises questions about demand dynamics in the AI market.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "Zoox Co-Founder Unveils Shape-Shifting Robot",
-      "body": "Tim Kentley-Klay's new company Hyprlabs is developing a shape-shifting delivery robot. The company promises to eliminate delivery fees for customers.",
+      "title": "Shape-Shifting Delivery Robot Eliminates Delivery Fees",
+      "body": "Hyprlabs, co-founded by Tim Kentley-Klay, is developing a shape-shifting delivery robot with zero-fee service model. The company challenges traditional delivery business economics through innovation.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-12",
       "topic": "AI Update"
     },
     {
-      "title": "SpaceX Builds 64-Foot Data Center Wall",
-      "body": "SpaceX is constructing a 64-foot wall around its Colossus data center to address noise complaints. The company faces multiple lawsuits claiming the data centers are noise nuisances.",
+      "title": "SpaceX Builds 64-Foot Wall Around Data Center",
+      "body": "SpaceX is constructing a massive wall around its Colossus data centers to address noise complaints. The facility has faced multiple lawsuits alleging it's a nuisance to surrounding areas.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-11",
       "topic": "AI Update"
     },
     {
-      "title": "Karman Raises $320M for Data Center Cooling",
-      "body": "SpaceX-inspired startup Karman raised $320M for its heat pump technology that cools data centers. The company claims its HPU can replace five conventional chillers while using 10% less power.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11",
-      "topic": "AI Update"
+      "title": "Teaching robots to move and think",
+      "body": "Robots can now plan tasks but struggle with reliable execution. Each robot must practice on its own body to learn movement effectively.",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-15",
+      "topic": "AI"
     },
     {
-      "title": "Security Clearances May Complicate AI Nationalization",
-      "body": "U.S. officials exploring 'soft nationalization' of AI face hurdles with security clearances for frontier AI researchers. Foreign citizenship, drug use, and unconventional lifestyles could disqualify Silicon Valley's most sought-after talent.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Jensen Huang Faces Congressional Scrutiny Again",
-      "body": "Nvidia CEO Jensen Huang had another difficult day in Congressional testimony. Representatives expressed concerns about potential criminal activity or negligence in the company's operations.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI Agent Instinct Launches Standalone App",
-      "body": "Instinct rolled out its own app ahead of WhatsApp's removal of AI agents. Multiple startups including Twin are being pushed off WhatsApp simultaneously.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nvidia Stock Erases Jensen Huang Gains",
-      "body": "Nvidia's stock has given back virtually all gains from Jensen Huang's hero's welcome on November 23. The company's rally has completely unwound in less than three weeks.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-11",
-      "topic": "AI Update"
-    },
-    {
-      "title": "The AI Clone Economy",
-      "body": "Startups are creating AI clones of doctors to replace expensive market research interviews. Drug companies pay doctors $500/hour to train these AI versions instead of conducting traditional research.",
+      "title": "AI clones of doctors reshaping drug research",
+      "body": "Startups are creating AI clones of doctors to replace expensive market research interviews. Drug companies pay $500/hour to interview these AI versions instead of real physicians.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-14",
       "topic": "AI"
     },
     {
-      "title": "Doctors Getting Paid for AI Clones",
-      "body": "AI clones of doctors are being used for pharmaceutical market research at a fraction of traditional costs. This emerging trend could reshape how drug companies gather physician insights.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "AI Infiltrating IVF Treatment",
-      "body": "AI tools are rapidly being integrated into fertility medicine to improve IVF outcomes. However, evidence of actual clinical benefits remains unclear despite widespread adoption.",
+      "title": "AI infiltrating IVF treatments",
+      "body": "AI tools are being rapidly integrated into fertility medicine to improve IVF outcomes. However, it remains unclear whether these AI applications are actually helping patients.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-11",
       "topic": "AI"
     },
     {
-      "title": "AI Doomsday Forecast by 2030",
-      "body": "A landmark AI Futures Project report predicted catastrophic AI outcomes by 2030. Researchers are now tracking whether these dire forecasts are actually on track.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-10",
-      "topic": "AI"
-    },
-    {
-      "title": "Free Gemini Agent Rolling Out",
-      "body": "Google is deploying free Gemini Agent capabilities across the Gemini app. This expansion makes advanced AI assistance available to broader user base.",
+      "title": "Google launches Lyria 4 music AI",
+      "body": "Google announces Lyria 4 with enhanced creative control features. The new version offers musicians more influence over AI-generated music outputs.",
       "source": "Ars Technica",
-      "publishedAt": "2026-12-14",
+      "publishedAt": "2026-12-15",
       "topic": "AI"
     },
     {
-      "title": "AI Vultures Feast on Bankrupt Data",
-      "body": "AI companies are acquiring and exploiting data from bankrupt companies and their employees. This practice raises significant privacy and ethical concerns.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-14",
-      "topic": "AI"
-    },
-    {
-      "title": "Monkeys Solve Knapsack Problem",
-      "body": "Researchers discovered monkeys can solve the computationally complex knapsack problem using algorithm-like approaches. This finding suggests animal cognition mirrors certain algorithmic thinking patterns.",
+      "title": "Gemini Agent rolling out to users",
+      "body": "Google's free Gemini Agent is beginning to roll out in the Gemini app. The agent aims to provide enhanced AI assistance for everyday tasks.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-14",
       "topic": "AI"
