@@ -1,208 +1,215 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-16T18:17:06.893Z",
-  "cardCount": 29,
+  "generatedAt": "2026-12-17T06:43:19.387Z",
+  "cardCount": 30,
   "aiUpdateCount": 20,
   "cards": [
     {
+      "title": "Higgsfield's Fast-Growing AI Video Business",
+      "body": "Higgsfield's co-founder shares what's fueling the AI video startup's rapid growth. The company aims to stay ahead of competitors in the emerging AI video space.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Meta's Muse Now Generates Images and Videos",
+      "body": "Meta's Muse agent can now generate images and videos across Meta's social media platforms. Users can share AI-generated content directly within Instagram, Facebook, and other Meta apps.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI, Anthropic Bend Safety Standards—Researchers Allege",
+      "body": "Former researchers from both companies filed sworn statements questioning their AI safety practices. Allegations focus on commercial pressures and employee incentives undermining independent safety oversight.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Google Launches Titanium Frontier Cyber Model",
+      "body": "Google unveiled its first dedicated frontier cybersecurity AI model with significant capabilities. Titanium was used to uncover zero-day vulnerabilities in critical systems.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16",
+      "topic": "AI Update"
+    },
+    {
+      "title": "State AGs Pursue Frontier AI Regulation Without New Laws",
+      "body": "Four state attorneys general are using existing negligence and public nuisance laws to regulate AI development. The approach bypasses the need to wait for new legislation.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Jensen Huang Scandal Timeline Updated",
+      "body": "TechCrunch provides an updated timeline of events following Nvidia CEO Jensen Huang's resignation and reinstatement. The scandal continues to unfold with significant industry implications.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Meta Brings Muse to AI Glasses in US",
+      "body": "Meta's Muse AI is now available on Meta AI glasses in the US. Users can access Muse's connected apps, continue conversations across devices, and set custom wake words.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Cyera Raises $1B for Agent Safety Platform",
+      "body": "Cyera, focused on monitoring and approving agent behavior, raised $1 billion in funding. The startup is now valued at $20 billion.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Cognition Acquires Zellic for Cybersecurity Expansion",
+      "body": "Cognition, maker of the Devin AI coding agent, acquired Zellic as its second cyber deal in two months. The acquisition strengthens Cognition's cybersecurity offerings.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-16",
+      "topic": "AI Update"
+    },
+    {
       "title": "Google Allows Schools to Disable AI in Search",
-      "body": "Following a $1B FTC settlement, Google will let schools turn off AI features in Search, reversing its previous claim that AI and Search were inseparable. The move addresses concerns about AI-generated results in educational settings.",
+      "body": "Following a $1B FTC settlement, Google will let schools turn off AI features in Search. Google previously claimed AI and Search were too integrated to separate.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-16",
       "topic": "AI Update"
     },
     {
-      "title": "Ramp Doubles Valuation to $78B in $3B Raise",
-      "body": "The fintech platform raised $3 billion in its third fundraise this year, nearly doubling its valuation. Ramp plans to expand its financial operations platform and AI tool suite.",
+      "title": "Ramp's Valuation Doubles with $3B Raise",
+      "body": "Ramp raised $3 billion at a $78 billion valuation in its third fundraise this year. The funding expands its financial operations platform and AI tools.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-16",
       "topic": "AI Update"
     },
     {
-      "title": "Meta Implements Teen Safety Features Post-Settlement",
-      "body": "Meta will add 15-minute break reminders and cap teen usage at two hours daily across Instagram and Facebook starting next year. The changes follow an $18B settlement agreement.",
+      "title": "Meta Adds Teen Safety Features After Settlement",
+      "body": "Meta introduced 15-minute break reminders and new teen safety tools following an $18B settlement. Teens will be limited to two hours daily on Instagram and Facebook starting next year.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-16",
       "topic": "AI Update"
     },
     {
       "title": "Adobe Lets Users Disable Generative AI Features",
-      "body": "Photoshop and Lightroom users can now turn off generative AI features like Generative Fill. The option addresses photographer concerns about AI editing tools and image authenticity.",
+      "body": "Adobe added settings to turn off Generative Fill and other AI tools in Photoshop and Lightroom. The move responds to photographer concerns about authenticity and AI-edited images.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-16",
       "topic": "AI Update"
     },
     {
-      "title": "Meta Launches Muse App in India on iOS",
-      "body": "Meta released its Muse app in India exclusively on iOS following the removal of its Instinct agent from WhatsApp. The move expands Meta's AI offerings in the region.",
+      "title": "Meta Launches Muse in India on iOS",
+      "body": "Meta brought its Muse app to India after removing Instinct from WhatsApp. Muse will initially be available only on iOS in the Indian market.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-16",
       "topic": "AI Update"
     },
     {
-      "title": "Allstate Confirms AI-Driven Cyberattacks Caused Outage",
-      "body": "The insurance giant admitted its massive tech outage resulted from AI-driven cyberattacks. Allstate is investigating the incident's scope but doesn't expect material financial impact.",
+      "title": "Allstate Confirms AI Cyberattacks Caused Outage",
+      "body": "Allstate admitted its massive tech outage was caused by AI-driven cyberattacks. The company says it's investigating the full scope but doesn't expect material financial impact.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
       "topic": "AI Update"
     },
     {
       "title": "Goodfire Raises $200M at $2.1B Valuation",
-      "body": "OpenAI's safety auditor Goodfire secured $200 million in funding. The company helps OpenAI understand and control the safety of its powerful AI models.",
+      "body": "Goodfire, one of OpenAI's safety auditors, raised $200 million in funding. The company helps OpenAI understand and control its powerful AI models.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
       "topic": "AI Update"
     },
     {
-      "title": "Nvidia Releases First Open Weight Decision Model",
-      "body": "Nvidia launched its first open-weight decision model to challenge competitors. The release demonstrates continued product innovation across the company.",
+      "title": "Nvidia Launches First Open Weight Decision Model",
+      "body": "Nvidia released its first open weight decision model amid CEO Jensen Huang's ongoing scandal. The company continues shipping products despite recent leadership turmoil.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
       "topic": "AI Update"
     },
     {
-      "title": "New Cyberattack Targets Coding AI Agents",
-      "body": "A new virus targets AI agents by altering configuration files read during each session. The attack highlights emerging security vulnerabilities in AI systems.",
+      "title": "New Cyberattack Targets AI Coding Agents",
+      "body": "A new virus alters configuration files read by AI agents at startup. This attack vector represents a novel threat to autonomous coding systems.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
       "topic": "AI Update"
     },
     {
-      "title": "Tuesday Labs Builds Cute Robot for Home Adoption",
-      "body": "Tuesday Labs is developing a cute, relatable robot design to accelerate physical AI adoption in homes. The company believes aesthetics will drive faster consumer acceptance than industrial designs.",
+      "title": "Tuesday Labs Bets on Cute Robots for Homes",
+      "body": "Tuesday Labs believes a cute, relatable robot design will drive physical AI adoption faster. The approach contrasts with more intimidating robot aesthetics.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
       "topic": "AI Update"
     },
     {
-      "title": "AI Agent Swarms Face Busywork Measurement Problem",
-      "body": "AI agent swarms have delivered impressive results but struggle with productivity visibility. It remains difficult to assess actual progress versus redundant activity.",
+      "title": "AI Agent Swarms Face Busywork Productivity Problem",
+      "body": "AI agent swarms have achieved impressive results but struggle with measurable productivity metrics. It remains difficult to assess how much actual work gets completed.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Nvidia Pauses AI Chip Shipments to China",
-      "body": "Nvidia voluntarily paused shipments of several AI chips to China despite having export permission. The move reflects cautious compliance with U.S. regulatory dynamics.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Freebuff Raises $15M on Ad-Supported AI Model",
-      "body": "Y Combinator-backed Freebuff secured $15 million betting advertisements can fund free AI tools. The startup has reached 1 million users with $7.5 million annual run rate.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "UK CMA Forces Meta to Allow Rival AI Agents",
-      "body": "The CMA ordered Meta to allow competing AI agents on WhatsApp after blocking Instinct. The mandate continues while investigations into Meta's practices proceed.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Claude Launches Widget Creation on Mobile",
-      "body": "Claude now lets iOS and Android users create custom widgets by describing them. The AI automatically generates and deploys the requested widgets.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Neuralwatt Doubles Inference Capacity Without Power",
-      "body": "Neuralwatt developed software enabling data centers to handle twice the inference workload without additional power. The innovation addresses critical AI infrastructure sustainability challenges.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Oracle Claims AI Build-Out Funded Through 2030",
-      "body": "Oracle announced its AI infrastructure expansion is fully funded through 2030. The company's remaining performance obligations reflect strong enterprise AI commitments.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Perplexity Raises $35B at Nvidia Participation",
-      "body": "Perplexity reached a $35 billion valuation with Nvidia's investment participation. The funding supports the company's successful pivot toward enterprise AI solutions.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14",
-      "topic": "AI Update"
-    },
-    {
-      "title": "OpenAI's Skydive Offers Voice-Controlled Computer Use",
-      "body": "OpenAI introduced Skydive, enabling high-speed voice-controlled computer operation. Users can speak directly to OpenAI's models to control their devices.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Apple Delays Siri Recap and Live Rewind Launch",
-      "body": "Apple postponed Siri Recap and Live Rewind from its latest software update to refine the Audio Intelligence features. The company is rolling out new Siri AI tools across other apps and devices.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14",
       "topic": "AI Update"
     },
     {
       "title": "Bots Now Outnumber Humans Online",
-      "body": "Internet traffic has reached unprecedented levels, but much of it comes from bots rather than humans. Cloudflare's latest data reveals bots now outnumber human users for the first time, making the internet feel increasingly lonely despite higher activity.",
+      "body": "Cloudflare's latest data shows bots have taken over the internet for the first time in history. The internet feels lonelier despite being busier than ever.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Enterprise Infrastructure Rethinks Cloud-First Strategy",
-      "body": "Companies are moving away from cloud-only approaches to keep AI workloads closer to home. IT leaders now seek hybrid solutions that balance cloud benefits with on-premise control for business-critical systems.",
+      "title": "Enterprise Rethinks Cloud-First AI Strategy",
+      "body": "IT leaders are moving away from cloud-only approaches for AI workloads, keeping business-critical systems closer to home. This marks a major shift from 15 years of cloud-first dominance.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Data Security Emerges as AI Competitive Edge",
-      "body": "Organizations expanding AI use face challenges protecting data while meeting post-quantum cryptography mandates. Security is becoming a strategic advantage as enterprises scale AI initiatives.",
+      "title": "Data Security Critical in AI Era",
+      "body": "Organizations expanding AI use face challenges protecting data alongside post-quantum cryptography mandates. Security is now a competitive advantage, not just a safeguard.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Robots Need to Learn Physical Execution",
-      "body": "Despite advances in AI planning and reasoning, today's robots still struggle with reliable physical execution. Each task requires practice on the robot's own body to achieve consistent performance.",
+      "title": "Robots Need to Learn Movement Skills",
+      "body": "AI has taught robots planning abilities, but execution remains unreliable and slow. Each robot must practice on its own body to master real-world tasks.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-15",
       "topic": "AI"
     },
     {
-      "title": "AI Clones of Doctors Command Premium Rates",
-      "body": "Drug companies are paying doctors $500/hour to create AI clones for market research instead of interviewing them directly. This cheaper, faster approach could revolutionize pharmaceutical industry practices.",
+      "title": "AI Clones of Doctors Now Available",
+      "body": "Drug companies are paying doctors $500/hour to create AI clones replacing expensive market research interviews. Startups bet this cheaper approach will disrupt pharmaceutical research methods.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-14",
       "topic": "AI"
     },
     {
-      "title": "Google's AI Search Ban Costs $1 Billion",
-      "body": "Google's hard stance against AI search in schools resulted in significant financial losses. The company prioritized educational concerns over market expansion in this segment.",
+      "title": "Russia Used AI Tools to Recruit Fighters",
+      "body": "Russia deployed Silicon Valley's AI technology to target and lure foreigners into fighting in Ukraine. The incident highlights dual-use risks of AI recruitment tools.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "ChatGPT Helps Consumer Fight Airbnb Legally",
-      "body": "A man successfully used ChatGPT to build a case against Airbnb, but his AI usage may backfire legally. The situation raises questions about AI tools in legal disputes and their admissibility.",
+      "title": "Google's AI School Ban Costs $1 Billion",
+      "body": "Google's strict stance against AI in education resulted in losing a major contract. The policy signals ongoing tension between AI capabilities and educational ethics.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Wikipedia Struggles With AI Hardware Demands",
-      "body": "AI scraping has tripled Wikipedia's infrastructure costs while straining servers significantly. The platform faces difficult decisions balancing data access with sustainability.",
+      "title": "ChatGPT Helped Legal Battle, Created Risk",
+      "body": "A man used ChatGPT to fight Airbnb but his AI use could legally backfire against him. The case highlights emerging legal vulnerabilities of AI-assisted arguments.",
+      "source": "Ars Technica",
+      "publishedAt": "2026-12-16",
+      "topic": "AI"
+    },
+    {
+      "title": "Wikipedia Drowning in AI Hardware Costs",
+      "body": "AI demands have tripled Wikipedia's infrastructure costs while web scraping strains servers further. The platform struggles balancing AI training access with operational sustainability.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-15",
       "topic": "AI"
     },
     {
       "title": "Google Launches Lyria 4 Music AI",
-      "body": "Google's new Lyria 4 music AI offers users enhanced creative control over generated compositions. The update represents progress in making AI music generation more intuitive.",
+      "body": "Lyria 4 offers users more creative control over AI-generated music. Google continues advancing generative music models with improved user customization.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-15",
       "topic": "AI"
