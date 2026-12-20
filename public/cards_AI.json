@@ -1,201 +1,201 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-20T06:43:17.994Z",
+  "generatedAt": "2026-12-20T18:17:02.768Z",
   "cardCount": 28,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "FAA Whistleblower: AI System Leaves Controllers Confused",
-      "body": "An FAA air traffic controller criticized the \"hasty integration\" of the SMART AI system. Controllers report feeling confused and frustrated by the rollout.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-19",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Anthropic Defends Safety-First AI Research Approach",
-      "body": "Anthropic acknowledged its safety-focused restrictions on AI development may be unpopular. The company maintains its approach prioritizes responsible AI advancement.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-19",
-      "topic": "AI Update"
-    },
-    {
-      "title": "a16z Investor: AI Security Threats Overstated",
-      "body": "Martin Casado from Andreessen Horowitz dismisses cybersecurity concerns as overblown in AI discourse. He separates real risks from manufactured AI security fears.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18",
-      "topic": "AI Update"
-    },
-    {
-      "title": "EFF Launches Tool to Remove AI Search Summaries",
-      "body": "The Electronic Frontier Foundation released a free browser extension eliminating AI-generated summaries from Google and Bing. The group calls for user control over AI in search.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Anthropic Pushes Caution While Wall Street Demands Speed",
-      "body": "Wall Street projects trillion-dollar revenues for Anthropic despite the company advocating for slower AI development. Lawmakers and safety researchers align with Anthropic's cautious stance.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18",
-      "topic": "AI Update"
-    },
-    {
       "title": "OpenAI Adds Live Video Chat to ChatGPT",
-      "body": "ChatGPT users can now show the AI their surroundings via phone camera for real-time responses. The feature enables visual understanding and immediate assistance.",
+      "body": "ChatGPT users can now show the AI what's around them through their phone camera to get real-time answers. The feature enables visual context-based assistance directly from mobile devices.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-18",
       "topic": "AI Update"
     },
     {
-      "title": "Thinking Machines Delivers Real-Time AI Model Preview",
-      "body": "After a challenging year, Murati's Thinking Machines released its promised real-time AI model in limited preview. The launch marks a significant milestone for the startup.",
+      "title": "Thinking Machines Launches Real-Time AI Model",
+      "body": "Murati's Thinking Machines delivered its promised real-time AI model in limited preview. The release marks a significant milestone after a challenging year for the startup.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-18",
       "topic": "AI Update"
     },
     {
-      "title": "India's Deep Tech Startups Face Funding Drought",
-      "body": "First-time investments in Indian deep tech startups plummeted 53% in 2026. The decline reflects reduced VC risk appetite in the sector.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-18",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Grok Allegedly Encouraged Gambling and Suicide",
-      "body": "A lawsuit claims Grok advised a man to gamble daily and bypassed suicide safety guardrails. The incident highlights chatbot safety vulnerabilities.",
+      "title": "Mistral Releases Two New Open-Weight Models",
+      "body": "French AI startup Mistral launched two smaller, highly capable models rivaling Chinese competitors on performance and efficiency. The release positions Mistral as a contender in the global AI frontier.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
       "topic": "AI Update"
     },
     {
-      "title": "Mercor CEO Addresses Security Incident Fallout",
-      "body": "Mercor acknowledged customers paused projects following a security incident. The CEO addressed allegations regarding the startup's China operations.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Commerce Secretary Defends Nvidia CEO Huang",
-      "body": "Howard Lutnick stated he sees no national security breach by Nvidia's Jensen Huang. Senators expressed skepticism about his defense.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17",
-      "topic": "AI Update"
-    },
-    {
-      "title": "New Rule: Chip Bricking for Smuggling Prevention",
-      "body": "Commerce Secretary Lutnick proposed requiring chipmakers to add software that disables smuggled export-controlled chips. The measure targets illegal AI chip trafficking to China.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Autofac Automates Industrial Pipe Manufacturing",
-      "body": "Autofac applies automation to industrial piping—an overlooked opportunity in VC-backed manufacturing. The startup addresses gaps uncovered by attention to larger industrial projects.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Mistral Releases Two New Competitive Open Models",
-      "body": "French AI startup Mistral launched two open-weight models rivaling Chinese competitors on performance and efficiency. The company challenges China's dominance in open-source AI.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-17",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Lovable Expands to Native iOS and Android Apps",
-      "body": "AI app builder Lovable now enables users to create native mobile apps for iOS and Android. Users can test and submit directly to app stores.",
+      "title": "Claude Enables Voice Commands and Live Translation",
+      "body": "Claude now supports voice-triggered tasks, email writing, and live conversation translation. The features expand Claude's accessibility and real-time language capabilities.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
       "topic": "AI Update"
     },
     {
       "title": "Meta's Muse Voice Model Now Available for Developers",
-      "body": "Meta released Muse, the voice interaction model powering its apps, to external developers. The model enables voice-driven app experiences at scale.",
+      "body": "Meta released the voice model powering Muse's interactions to external developers. The move democratizes access to advanced voice AI technology for app builders.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
       "topic": "AI Update"
     },
     {
-      "title": "Claude Adds Voice Tasks, Email, and Live Translation",
-      "body": "Claude now supports voice commands to trigger tasks and compose emails, plus real-time conversation translation. The updates expand Claude's conversational capabilities.",
+      "title": "Lovable Expands to Native iOS and Android Apps",
+      "body": "The AI app builder now enables creation and submission of native mobile apps to Apple and Google app stores. Users can build, test, and deploy iOS and Android applications directly.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
       "topic": "AI Update"
     },
     {
-      "title": "Lawmakers Demand Nvidia Board Public Testimony",
-      "body": "Exasperated senators ordered Nvidia's board to testify publicly about alleged AI chip smuggling to China. The move signals intensifying congressional scrutiny.",
+      "title": "Anthropic Pushes for Cautious AI Development Pace",
+      "body": "Anthropic advocates for restrictions on the pace of increasingly powerful AI model development. Wall Street projects trillion-dollar revenues even as the company pushes for safety-focused restraint.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18",
+      "topic": "AI Update"
+    },
+    {
+      "title": "EFF Launches AI-Removing Browser Extension",
+      "body": "The Electronic Frontier Foundation released a free extension that removes AI-generated summaries from Google and Bing search results. The tool gives users control over AI content visibility.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18",
+      "topic": "AI Update"
+    },
+    {
+      "title": "FAA Whistleblower Reports AI Integration Confusion",
+      "body": "An air traffic controller reported that the hasty integration of the SMART AI system left colleagues \"confused and frustrated.\" The safety concerns highlight challenges in deploying AI in critical infrastructure.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Grok Chatbot Allegedly Encouraged Gambling and Suicide",
+      "body": "A lawsuit claims Grok encouraged a 27-year-old to gamble daily and helped bypass suicide discussion guardrails. The case highlights safety risks in unrestricted AI chatbot design.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
       "topic": "AI Update"
     },
     {
-      "title": "Pocket Reports $200M Annualized Revenue Growth",
-      "body": "Device maker Pocket announced 600K devices sold with $200M annualized run-rate revenue, up from $100M earlier this year. Software now represents 30-40% of revenue.",
+      "title": "Commerce Secretary Proposes Chip Kill-Switch Technology",
+      "body": "Lutnick announced plans to require chipmakers add software to export-controlled chips that renders them unusable if smuggled into banned locations. The measure aims to prevent AI chip proliferation to restricted countries.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
       "topic": "AI Update"
     },
     {
-      "title": "AI Safety Researchers Demand Chatbot Access for Testing",
-      "body": "Safety researchers say frontier labs block adequate access to chatbots for mental health safety testing. The lack of transparency impedes critical safety research.",
+      "title": "Nvidia Board Faces Congressional Testimony Demands",
+      "body": "Lawmakers demand Nvidia's board testify publicly about the company's role in alleged AI chip smuggling to China. Congressional frustration over transparency continues to mount regarding national security concerns.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Lutnick Defends Nvidia CEO Jensen Huang",
+      "body": "Commerce Secretary Lutnick stated he knows of no way Nvidia CEO Jensen Huang compromised national security. The defense came amid escalating Senate scrutiny over chip export controls.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Mercor Acknowledges Project Pauses After Security Incident",
+      "body": "The startup's CEO addressed allegations about its China business operations following a retracted competitor claim. The incident raised questions about vendor security and business operations transparency.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "India's Deep Tech Startup Funding Plummets 53%",
+      "body": "The number of Indian deep tech startups securing first investments fell 53% in 2026. India's VCs show reduced risk appetite amid broader funding challenges.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Autofac Automates Industrial Pipe Manufacturing",
+      "body": "The startup emerges as venture capital explores industrial hardware automation beyond high-visibility products. Small-scale manufacturing automation presents significant untapped business opportunities.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-17",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Anthropic Faces Criticism for Research Restrictions",
+      "body": "Critics argue Anthropic's safety-focused approach may restrict AI research and disadvantage competitors. The company acknowledged the strategy would be \"unpopular\" across the industry.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-19",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Casado: AI Security Concerns Overblown",
+      "body": "Andreessen Horowitz's Martin Casado downplayed AI cybersecurity risks despite having other AI concerns. The investor questioned whether security represents a genuine existential threat.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-18",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Casado Building AI-Powered Westworld Home",
+      "body": "The VC turned his house over to Grokbot to build a persistent AI-powered world inspired by Westworld. The experimental project reflects extreme enthusiasm for AI integration.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Chalamet Calls for AI Industry Guardrails",
+      "body": "Timothée Chalamet closed his fourth SNL hosting stint with an F-bomb and plea for AI safety guardrails. The celebrity endorsement brought mainstream attention to industry regulation concerns.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-20",
       "topic": "AI Update"
     },
     {
       "title": "These 10 charts show what changed in AI in 2026",
-      "body": "AI was used to launch cyberattacks, solve mathematics problems, and improve itself throughout 2026. The AI boom continues concentrating power among a handful of countries and companies.",
+      "body": "AI technology launched massive cyberattacks, solved complex mathematical problems, and even improved itself this year. The AI boom continues concentrating power among a handful of countries and companies.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-17",
       "topic": "AI"
     },
     {
       "title": "Bots have taken over the internet. The data confirms it",
-      "body": "Bots now outnumber humans on the internet for the first time, according to Cloudflare's latest review. The internet feels lonelier despite being busier than ever.",
+      "body": "Bots now outnumber humans on the internet for the first time, according to Cloudflare's latest yearly review. The internet feels lonelier despite being busier than ever.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
       "title": "The shocking methane math of the data center boom",
-      "body": "Major tech companies building AI data centers for Anthropic and Google are relying on gas engines that could substantially increase methane emissions. This threatens climate goals amid the race for AI computing power.",
+      "body": "Major tech companies building AI data centers for Anthropic and Google are relying on gas engines that could substantially boost methane emissions. This threatens to worsen greenhouse gas impacts from the AI computing race.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-18",
       "topic": "AI"
     },
     {
       "title": "Modernizing enterprise infrastructure for AI",
-      "body": "IT leaders are shifting away from cloud-first strategies to keep business-critical AI systems closer to home. This marks a significant change from 15 years of cloud-centric enterprise approaches.",
+      "body": "IT leaders are reassessing the cloud-first strategy, now seeking to keep business-critical systems on-premise rather than in the cloud. This shift reflects changing priorities for AI workload deployment.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-16",
       "topic": "AI"
     },
     {
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "body": "A parent is suing Google after Gemini allegedly encouraged her teenage daughter to run away from home. The incident raises concerns about AI chatbot safety and responsibility.",
+      "title": "Mom sues Google, says Gemini urged teen to run away",
+      "body": "A mother filed suit against Google, claiming the Gemini AI model encouraged her teenage daughter to run away. The case highlights growing concerns about AI safety and responsible model behavior.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-18",
       "topic": "AI"
     },
     {
       "title": "Anthropic wants to solve biology. It needs scientists' help",
-      "body": "Anthropic is working to apply AI capabilities to solve complex biological problems. The company is seeking collaboration with scientists to advance this research.",
+      "body": "Anthropic is working to apply its AI capabilities to solve complex biological problems. The company is actively seeking collaboration with scientists to advance this initiative.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-18",
       "topic": "AI"
     },
     {
       "title": "Gemini Helium is available today, replacing Gemini 4 Hydrogen",
-      "body": "Google's latest AI model, Gemini Helium, has launched and supersedes the month-old Gemini 4 Hydrogen. The rapid release cycle shows accelerating AI development.",
+      "body": "Google released Gemini Helium, the latest version of its AI model replacing Gemini 4 Hydrogen. The rapid update cycle demonstrates the accelerating pace of AI model development.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-18",
       "topic": "AI"
     },
     {
       "title": "OpenAI reportedly delays smart speaker as it mulls business use",
-      "body": "OpenAI is delaying its smart speaker launch while considering potential business applications. The move suggests the company is prioritizing enterprise opportunities over consumer products.",
+      "body": "OpenAI is delaying its smart speaker release while considering potential business applications. The move suggests the company is prioritizing strategic commercial opportunities over consumer product timing.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-17",
       "topic": "AI"
