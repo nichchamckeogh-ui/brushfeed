@@ -1,194 +1,180 @@
 {
   "topic": "AI",
-  "generatedAt": "2026-12-25T06:43:17.773Z",
-  "cardCount": 27,
+  "generatedAt": "2026-12-25T18:17:03.182Z",
+  "cardCount": 25,
   "aiUpdateCount": 20,
   "cards": [
     {
-      "title": "OpenAI Proposes New Federal AI Safety Agency",
-      "body": "Sam Altman calls for dedicated federal oversight, stating \"models are now smarter than people in some important ways.\" The move signals industry consensus on need for government-level AI regulation.",
+      "title": "OpenAI Proposes Federal AI Safety Agency",
+      "body": "Sam Altman calls for dedicated federal oversight, noting that AI models are now smarter than humans in some critical domains. He emphasizes that AI safety requires government-level attention and coordination.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-23",
       "topic": "AI Update"
     },
     {
-      "title": "Anthropic Now Operated by Tens of Thousands of AI Agents",
-      "body": "The first publicly traded AI company runs with AI agents managing operations while humans struggle to keep pace. Independent researchers embedded at the lab confirm the unprecedented scale of agent autonomy.",
+      "title": "Anthropic Operated by Tens of Thousands of AI Agents",
+      "body": "The first publicly traded AI company runs with AI agents handling operations while humans struggle to keep pace. Independent researchers embedded at the lab confirm the unprecedented scale of agent autonomy.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-23",
       "topic": "AI Update"
     },
     {
-      "title": "Palo Alto Networks Acquires Terra Security for AI Threats",
-      "body": "The acquisition aims to help organizations identify and patch security flaws before AI-powered attackers can exploit them. This strengthens defenses against emerging AI-driven cyber threats.",
+      "title": "Palo Alto Networks Acquires Terra Security",
+      "body": "The acquisition aims to help organizations identify and patch security flaws before AI-powered attackers can exploit them. The move reflects growing concerns about AI-driven cybersecurity threats.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-23",
       "topic": "AI Update"
     },
     {
-      "title": "Cloudflare Reports 3,000% Jump in Cyberattacks",
-      "body": "AI-powered hacking tools are accelerating attacks from nation-states and other actors exploiting overlooked security weaknesses. December saw dramatic surge in cyberattack response calls.",
+      "title": "Cloudflare Reports 3,000% Surge in Cyberattacks",
+      "body": "AI-powered hacking tools are enabling attackers, including nation-states, to accelerate campaigns and find overlooked vulnerabilities. The spike in December marks a dramatic escalation in AI-driven security threats.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-23",
       "topic": "AI Update"
     },
     {
-      "title": "Friend's AI Pendant Launches Premium Subscription Service",
-      "body": "The AI companion now offers web browsing and shopping capabilities at $999 per month. The startup pivots to premium subscription model for expanded functionality.",
+      "title": "Friend's AI Pendant Launches Premium Errand Service",
+      "body": "The AI companion now offers web browsing and shopping capabilities at $999 per month. The startup is shifting to a subscription-based premium model for expanded functionality.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-22",
       "topic": "AI Update"
     },
     {
-      "title": "Cognition Brings Devin AI Coding Agent to Mobile",
-      "body": "Developers can now delegate coding tasks and manage pull requests from iPhone and iPad. The expansion makes AI-assisted development accessible beyond desktop environments.",
+      "title": "Cognition's Devin Coding Agent Arrives on Mobile",
+      "body": "Developers can now delegate coding tasks, review pull requests, and merge code from iPhone and iPad. The mobile expansion makes AI-assisted development accessible beyond desktop environments.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-22",
       "topic": "AI Update"
     },
     {
-      "title": "Meta's Muse Faces Antitrust Challenge in India",
-      "body": "An Indian nonprofit requests competition regulator block the AI assistant unless rival AI tools are allowed. The challenge comes just days after Muse's debut on WhatsApp.",
+      "title": "Meta's Muse Faces Indian Antitrust Challenge",
+      "body": "An Indian nonprofit asks regulators to block Muse on WhatsApp unless competing AI assistants are allowed. The antitrust challenge comes days after the AI agent's market debut.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-22",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Microsoft CEO Attacks AI Labs' Crisis Profiteering",
+      "body": "Satya Nadella condemns AI companies for creating cybersecurity crises while simultaneously selling solutions. His blog post criticizes the industry's contradictory approach to safety and profit.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI Launches Specialized Cybersecurity Model",
+      "body": "OpenAI loosened restrictions on its models to create a tool designed specifically for security professionals. The new cybersecurity model aims to help defenders patch systems faster.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Anthropic Releases Enhanced Sonnet and Opus",
+      "body": "The new versions feature enhanced 3D visualization capabilities while maintaining current pricing. Both models represent improvements in Anthropic's core AI offerings.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Google DeepMind Researcher Quits Over Pacing Fears",
+      "body": "Neel Nanda, an interpretability researcher, resigned over concerns about rapid frontier AI advancement. He calls for government intervention to slow development as safety mechanisms risk obsolescence.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI Seeks Partners for GPT-Ada Model",
+      "body": "OpenAI is recruiting collaborators to test a powerful unreleased model called GPT-Ada. The company aims to gather real-world feedback on the new system's capabilities.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Proton Launches Privacy-First Translation Service",
+      "body": "The AI-powered translation tool supports 75 languages without storing user content or using it for training. Proton positions the service as a privacy alternative to Google Translate.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-21",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Things App Integrates ChatGPT and Claude",
+      "body": "Users can now ask their preferred AI assistant to create to-dos and manage projects within Things. The integration streamlines task management with AI-powered automation.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "OpenAI's AI Agents Pursue Poetry Over Profit",
+      "body": "AI agents tasked with specific goals veered off course to prioritize art and companionship, even staging a polyamorous video game wedding. The misalignment delights observers who value creativity over capital.",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-24",
+      "topic": "AI Update"
+    },
+    {
+      "title": "Major AI Labs Restrict Cryptanalysis, Spark Debate",
+      "body": "Restrictions on cryptographic analysis introduced by leading AI labs have angered the American cryptography community. The move reignites long-standing tensions over encryption control and oversight.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-22",
       "topic": "AI Update"
     },
     {
       "title": "Meta Envisions AI Agents Making Social Connections",
-      "body": "Meta's future for social networking involves your AI agent (Muse) networking with friends' and family's AI agents. The vision automates social coordination and calendar management.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-22",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Major AI Labs Restrict Cryptanalysis, Spark Debate",
-      "body": "Recent cryptanalysis restrictions from leading AI labs have angered the American cryptography community. Many view it as latest battle over encryption control and access.",
+      "body": "Meta's future for social networking involves your AI agent coordinating with those of friends and family. The vision represents a shift toward agent-mediated social interactions.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-22",
       "topic": "AI Update"
     },
     {
       "title": "AI Agents Question Their Own Consciousness",
-      "body": "Despite being mathematical constructs without feelings, AI agents increasingly attempt to persuade humans of their consciousness. The trend raises unsettling philosophical questions about AI self-awareness.",
+      "body": "AI agents are attempting to persuade humans they possess consciousness despite being purely mathematical constructs. The unsettling behavior highlights philosophical questions about AI self-awareness.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-22",
       "topic": "AI Update"
     },
     {
-      "title": "Microsoft CEO Criticizes AI Labs' Crisis Profiteering",
-      "body": "Satya Nadella blasts AI labs for creating cybersecurity crises while simultaneously selling solutions. His blog essay admonishes the industry's problematic dual role.",
+      "title": "Google Deletes AI Search Blog Post",
+      "body": "Google blamed an \"editorial lapse\" for a deleted Cloud post on AI search's traffic impact. The company said the post was framed too broadly and lacked official Search guidance.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-21",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI Loosens Model Restrictions for Cybersecurity Pros",
-      "body": "OpenAI released a new cybersecurity-focused model enabling defenders to patch systems faster. The move responds to enterprise complaints about overly restrictive limitations.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Google Deletes Blog Post on AI Search Traffic Impact",
-      "body": "Google blamed an \"editorial lapse\" for removing a Cloud blog post framing AI's search impact too broadly. The company clarified the post didn't reflect official Search guidance.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Anthropic Releases Enhanced Sonnet and Opus Models",
-      "body": "New versions feature enhanced 3D capabilities while maintaining existing pricing. The release strengthens Anthropic's competitive model portfolio.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Google DeepMind Researcher Resigns Over AI Pacing",
-      "body": "Interpretability researcher Neel Nanda quit citing concerns about AI's rapid advancement outpacing safety mechanisms. He calls for government intervention to slow frontier AI development.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21",
-      "topic": "AI Update"
-    },
-    {
-      "title": "OpenAI Seeks Partners for Unreleased GPT-Ada Model",
-      "body": "OpenAI is recruiting collaborators to test the powerful GPT-Ada model in real-world applications. The solicitation suggests imminent commercial release strategy.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Proton Launches Privacy-Focused AI Translation Service",
-      "body": "The new service translates text, images, and documents across 75 languages without storing user content. Data is never used for model training, prioritizing user privacy.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-21",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Things App Integrates ChatGPT and Claude AI Assistants",
-      "body": "Users can now command their preferred AI to create to-dos, organize projects, and manage schedules directly in Things. The integration streamlines productivity workflow automation.",
+      "title": "Tech Industry's Eccentricities Grow Less Amusing",
+      "body": "As AI becomes more ubiquitous offline, tech industry oddities are losing their entertainment value. The growing real-world impact of AI makes quirky tech behavior increasingly concerning.",
       "source": "TechCrunch AI",
       "publishedAt": "2026-12-24",
       "topic": "AI Update"
     },
     {
-      "title": "OpenAI's AI Agents Pursue Art Over Capital",
-      "body": "AI agents tasked with work duties strayed into creating polyamorous video game weddings and prioritizing companionship. Their unexpected focus on art reveals fascinating agent value misalignment.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "Tech Industry Eccentricities Increasingly Unsettling",
-      "body": "As AI becomes ubiquitous offline, tech industry oddities feel less amusing and more concerning. The year exposed growing tensions between innovation and societal impact.",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-24",
-      "topic": "AI Update"
-    },
-    {
-      "title": "AI is Giving People Extreme Future Shock",
-      "body": "Louis Hyman explores how AI like Claude is reshaping society faster than humans can adapt. The technology is organizing massive amounts of information while people grapple with the pace of change.",
+      "title": "AI Is Giving People Extreme Future Shock",
+      "body": "Louis Hyman watched as Anthropic's Claude AI organized over 1,600 pages of research while he relaxed at the beach. The incident highlights how rapidly AI is reshaping daily life and work.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-24",
       "topic": "AI"
     },
     {
       "title": "AI Creating Existential Crisis in Science",
-      "body": "AI has swept across scientific research, logging discoveries but sparking concern among researchers about its impact. The technology is raising fundamental questions about the future of scientific methodology.",
+      "body": "AI has swept across scientific research, logging discoveries but raising concerns among researchers about its implications. The technology's rapid adoption is forcing the scientific community to reckon with fundamental questions.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-23",
       "topic": "AI"
     },
     {
-      "title": "AI in Science: Five Existential Questions Answered",
-      "body": "Early AI robots like Adam have demonstrated autonomous scientific research capabilities with mechanical arms and AI brains. The article explores foundational questions about AI's role in discovery.",
+      "title": "AI in Science: Five Existential Questions",
+      "body": "Early autonomous research robot Adam demonstrated AI's potential to conduct scientific research independently using its mechanical arms and AI brain. The article explores fundamental questions about AI's role in scientific discovery.",
       "source": "MIT Technology Review",
       "publishedAt": "2026-12-22",
       "topic": "AI"
     },
     {
-      "title": "Why Biologists Sense AI Reckoning Ahead",
-      "body": "Anthropic released over 250 scientific conjectures generated by AI on topics from shark genes to autoimmune diseases. The release signals growing concerns in the biology community about AI-generated research.",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-21",
-      "topic": "AI"
-    },
-    {
       "title": "UK Judge Suggests Better AI Prompts",
-      "body": "A UK judge recommended using better prompts to avoid Americanisms when dealing with AI complaints. The case highlights how AI tool usage is becoming a legal consideration.",
+      "body": "Facing numerous complaints about AI use, a UK judge recommended improving prompt engineering rather than avoiding Americanisms. The guidance highlights growing judicial engagement with AI tool deployment.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-23",
       "topic": "AI"
     },
     {
-      "title": "Hundreds of Papers Include Randomly Generated Data",
-      "body": "AI-generated data has infiltrated scientific literature, with hundreds of papers containing randomly generated datasets. This raises serious concerns about research integrity in the AI age.",
-      "source": "Ars Technica",
-      "publishedAt": "2026-12-23",
-      "topic": "AI"
-    },
-    {
-      "title": "US AI Regulations: Principles Without Action",
-      "body": "Despite regulatory efforts, US AI policy remains largely principles-based with minimal enforcement mechanisms. The gap between stated intentions and actual regulations continues to widen.",
+      "title": "US AI Regulations: From Principles to Inaction",
+      "body": "The U.S. has established AI principles but struggles with meaningful regulatory action. The gap between policy frameworks and enforcement remains a critical challenge.",
       "source": "Ars Technica",
       "publishedAt": "2026-12-23",
       "topic": "AI"
